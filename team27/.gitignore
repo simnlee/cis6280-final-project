@@ -1,0 +1,16 @@
+__pycache__/
+.DS_Store
+logs/
+outputs/train_heights/
+outputs/tall/
+outputs/selection/
+outputs/refine/
+outputs/ablate/
+outputs/validation-*.part
+*.pyc
+*.tmp
+report/*.pdf
+report/preview/
+*.zip
+*.bundle
+*.mp4

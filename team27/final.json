@@ -1,0 +1,13 @@
+{
+  "calibration": "camera.npz",
+  "joint": true,
+  "delta": [
+    0,
+    0,
+    16
+  ],
+  "short_profile": 55,
+  "grip": {
+    "60x55": 0.17
+  }
+}
