@@ -1,0 +1,15 @@
+Extracted 794 usable labels.
+0 RMS mm / classification errors [0.1563237  0.12305218] [0 1]
+1 RMS mm / classification errors [0.143409   0.24408871] [0 0]
+2 RMS mm / classification errors [0.30770899 0.42635085] [0 0]
+3 RMS mm / classification errors [0.17027969 0.29748955] [0 0]
+Controls including final pause 1379 1436
+Passed 200 full action streams. Planned lengths 1379 1436
+slip (2, 9, 2, 3) exact match
+correction (2, 9, 2, 3) exact match
+poses (9, 2, 22) exact match
+lift (2, 9, 10, 2) exact match
+release (2, 9, 2, 3) exact match
+visual (4, 3501, 4) exact match
+scale (25,) exact match
+home (22,) exact match

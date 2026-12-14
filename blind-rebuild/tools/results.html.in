@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four-box stacking | The 100 reserved layouts</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#202b2b;background:#f6f5ef;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+main{width:min(960px,92%);margin:auto}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+header,footer{font-size:.82rem;padding:20px 0;border-bottom:1px solid #c6ceca}header strong{letter-spacing:.09em;text-transform:uppercase;font-size:.76rem;color:#166556}
+h1,h2,h3,p{margin:0}h1{font:normal clamp(2rem,5vw,3.4rem)/1.07 Georgia,serif;letter-spacing:-.035em;margin:30px 0 12px}h2{font-size:1.15rem;letter-spacing:-.02em}
+p{max-width:75ch;color:#435352}a{color:#075c54;text-underline-offset:3px}p+p{margin-top:10px}
+#stats{margin:26px 0 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;border-block:1px solid #bdc9c3;padding:17px 0}
+.metric{display:block;font-weight:600;letter-spacing:-.04em;font-size:clamp(1.65rem,4.8vw,2.6rem);font-variant-numeric:tabular-nums;color:#104f42}
+small,.muted{color:#526661;font-size:.86rem}section{margin-top:30px}select{font:inherit;font-size:.9rem;background:#fff;color:#1a3330;border:1px solid #bccfca;border-radius:6px;padding:6px 9px}
+.inset{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(265px,1fr);gap:32px;align-items:start;padding:20px 0}
+#grid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+button{font:inherit;cursor:pointer;color:inherit}button.tile{padding:0;border:0;display:flex;align-items:center;justify-content:center;aspect-ratio:1.15;border-radius:4px;font-size:.9rem;font-weight:550;transition:opacity .15s}
+button:focus-visible,button[aria-pressed="true"]{outline:2px solid #092f30;outline-offset:1px;position:relative;z-index:1}
+.held{background:#14685b;color:white}.lost{background:#efd498;color:#463000}.miss{background:#cf6340;color:white}.dim{opacity:.22}.tile:hover,.tile:focus{opacity:1;filter:brightness(.93)}
+#inspect{border-top:2px solid #1a3934;padding:16px 0}#inspect h3{font-size:1.55rem;font-weight:550;letter-spacing:-.02em}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.91rem;margin:10px 0 14px}
+th,td{text-align:right;padding:8px 0;border-bottom:1px solid #c7d2cc}th:first-child,td:first-child{text-align:left}th{font-size:.78rem;color:#50605b;font-weight:550}
+.key{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0;font-size:.84rem}.key b{display:inline-block;width:.78rem;height:.78rem;border-radius:2px;margin-right:5px}
+#detail{font-size:.94rem;margin-bottom:12px}footer{margin-top:30px;border-top:1px solid #c6ceca;border-bottom:0;padding-bottom:36px}
+@media(max-width:720px){.inset{grid-template-columns:1fr;gap:20px}#stats{gap:6px}#stats small{font-size:.75rem}.muted{font-size:.82rem}button.tile{font-size:.78rem}header{gap:2px}}
+</style>
+<main>
+<header><strong>Stacking study &nbsp; / &nbsp; Code as Policies</strong><span>Local diagnostic · Public validation split</span></header>
+<h1>The 100 reserved layouts</h1>
+<p>A fresh coding agent developed one controller from 200 demonstration layouts. We froze its files before running it on the remaining 100 layouts with sample seeds 0, 2 and 3.</p>
+<div id="stats"></div>
+<p id="headline"></p>
+<section>
+<div class="row"><h2>Inspect each layout</h2><select id="seed" aria-label="Sample seed"><option value="0">Sample seed 0</option><option value="1">Sample seed 2</option><option value="2">Sample seed 3</option></select></div>
+<p class="muted">Each square shows peak boxes for one layout. Select a square to see its final count and hold outcome.</p>
+<div class="key" id="key"></div>
+<div class="inset"><div id="grid"></div><aside id="inspect" aria-live="polite"></aside></div>
+</section>
+<section>
+<h2>What the comparison tells us</h2>
+<p id="paired"></p><p>The original project had already evaluated these public layouts. The fresh builder had no access to those scores. The controllers used different data and development procedures, so this comparison cannot isolate the effect of a single method change.</p>
+<p class="muted">Intervals use 10,000 bootstrap resamples of the 100 layout means. The three sample seeds repeat those same layouts. The course’s separate held-out evaluation is still required.</p>
+</section>
+<footer><a href="PROTOCOL.md">Protocol</a><a href="frozen/policy.py">Frozen controller</a><a href="results/scenes.csv">Scene table</a><a href="results/summary.json">Metrics</a><a href="records/freeze.json">Freeze receipt</a></footer>
+</main>
+<script>
+const info=@@DATA@@, rows=@@ROWS@@;
+const el=id=>document.getElementById(id), f=(v,n=2)=>Number(v).toFixed(n);
+const metric=(name,value)=>'<div><small>'+name+'</small><span class="metric">'+value+'</span></div>';
+const v=info.rebuilt, d=info.paired_new_minus_original;
+el('stats').innerHTML=metric('Mean peak',f(v.mean_boxes)+'/4')+metric('Mean final',f(v.mean_final)+'/4')+metric('Ten-step holds',f(v.hold_rate*100,1)+'%');
+el('headline').textContent='The rebuilt controller held all four boxes for ten consecutive controls in '+v.held+' of 300 episodes. The 95% interval for mean peak is '+v.mean_boxes_ci95.map(x=>f(x)).join(' to ')+'. '+(v.outcomes_identical_across_seeds?'Peak, final count and hold status matched across all three seeds for every layout.':'Some outcomes varied across seeds.');
+el('paired').textContent='On these same layouts the original controller averaged '+f(info.original_on_same_layouts.mean_boxes)+' peak boxes. The rebuild scored higher on '+d.wins+' layouts, tied on '+d.ties+' and scored lower on '+d.losses+'. The mean difference was '+f(d.mean)+' boxes (95% paired interval '+d.ci95.map(x=>f(x)).join(' to ')+').';
+const classify=([p,end,h])=>h?'held':p===4?'lost':'miss';
+const labels={held:'Held four',lost:'Reached four briefly',miss:'Peaked below four'};
+let index=rows.findIndex(r=>!r[1][0][2]);if(index===-1)index=0;
+function focusLayout(i){
+ index=i;const [id,out,ref]=rows[i];const seed=Number(el('seed').value);
+ const [peak,end,held]=out[seed];const tag=classify(out[seed]);
+ for(let n=0;n<100;n++)el('grid').children[n].setAttribute('aria-pressed',String(n===i));
+ el('inspect').innerHTML='<small>'+labels[tag]+'</small><h3>Layout '+id+'</h3><table><thead><tr><th>Seed</th><th>Peak</th><th>Final</th><th>Held four</th></tr></thead><tbody>'+out.map(([p,e,h],j)=>'<tr><td>'+[0,2,3][j]+'</td><td>'+p+'</td><td>'+e+'</td><td>'+(h?'Yes':'No')+'</td></tr>').join('')+'</tbody></table><p id="detail">'+(held?'The stack met the ten-control hold requirement.':peak===4?'All four counted at some point, but the stack missed the ten-control hold.':'This episode peaked at '+peak+' boxes and ended at '+end+'.')+'</p><p class="muted">Original mean peak for this layout was '+f(ref)+'.</p>';
+}
+function render(){
+ const j=Number(el('seed').value);let counts={held:0,lost:0,miss:0};el('grid').replaceChildren();
+ rows.forEach(([id,out],i)=>{const [peak,end,h]=out[j],kind=classify(out[j]);counts[kind]++;const b=document.createElement('button');b.className='tile '+kind;b.title='Layout '+id+' · '+labels[kind];b.setAttribute('aria-label',b.title+' · Peak '+peak+', final '+end);b.textContent=peak;b.onclick=()=>focusLayout(i);el('grid').appendChild(b)});
+ el('key').innerHTML=Object.keys(counts).map(k=>'<span><b class="'+k+'"></b>'+labels[k]+' ('+counts[k]+')</span>').join('');focusLayout(index);
+}
+el('seed').onchange=render;render();
+</script>
+</html>

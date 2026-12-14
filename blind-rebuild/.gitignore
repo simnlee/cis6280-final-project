@@ -1,0 +1,6 @@
+*.zip
+room/
+new-evaluation/
+.venv/
+.ruff_cache/
+__pycache__/

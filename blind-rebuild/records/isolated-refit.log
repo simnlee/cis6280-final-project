@@ -1,0 +1,12 @@
+Resolved 1 package in 7ms
+Installed 1 package in 32ms
+ + numpy==2.5.3
+200 input archives recovered with matching hashes.
+Work directory contains fit.py and policy.py only. Access to existing fit, split, old policy and results blocked.
+Extracted 794 usable labels.
+0 RMS mm / classification errors [0.1563237  0.12305218] [0 1]
+1 RMS mm / classification errors [0.143409   0.24408871] [0 0]
+2 RMS mm / classification errors [0.30770899 0.42635085] [0 0]
+3 RMS mm / classification errors [0.17027969 0.29748955] [0 0]
+Controls including final pause 1379 1436
+Exact match on all 8 arrays: slip, correction, poses, lift, release, visual, scale, home

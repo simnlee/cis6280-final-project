@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-14T21:11:23.461359+00:00",
+  "files": {
+    "parameters.npz": "00d39d0d2b46f0294940c8f5b58d3171a01ca148e6d21a60da45e5038f454ab8",
+    "policy.py": "b9a715e063c6df26dc039d12fa27c3fec886d2ccdadbaee815f8b881faf24f3c"
+  },
+  "course": "9540172640099ac764e3eeca52d09265dbb018fb",
+  "split_sha256": "a026d5298f790d53ce73fe116ec0148235ec00711119ad8204a22273d8a6c054",
+  "demonstrations_sha256": "4257ee118fdb82188c8d39a34fc29282e8255bcc6e32eccd71b8d4b1fe932153",
+  "adapter_sha256": "ca35140c7b6adfcad2bb6baf5416d7917065e122afb7e3806dbc5b506d6ee6aa"
+}

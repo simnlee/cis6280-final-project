@@ -1,0 +1,16 @@
+{
+  "development": 200,
+  "reserved": 100,
+  "common_scene_ids": 0,
+  "development_screen_layouts": 35,
+  "screened_reserved": 0,
+  "selected_files_equal_freeze": true,
+  "unique_initial_rgb_pairs": 300,
+  "reserved_exact_initial_rgb_matches": 0,
+  "reserved_exact_sizes_materials_xy_matches": 0,
+  "reserved_same_size_material_arrangement_ignoring_xy": 3,
+  "distinct_train_width_height_material_combinations": 18,
+  "reserved_objects": 400,
+  "reserved_objects_known_width_height_material": 400,
+  "reserved_objects_same_slot_known_width_height_material": 400
+}
