@@ -1,5 +1,7 @@
 # Reproduce the experiments
 
+For the GitHub review branch, set `TEAM="$PWD/team27"` at the repository root before cloning a separate course checkout. The [quick review](PROCESS.md) runs without a second checkout.
+
 Use a clean [course checkout at 95401726](https://github.com/GMLR-Penn/cis6280-final-project/tree/9540172640099ac764e3eeca52d09265dbb018fb) and a separate copy of the Team 27 archive. All commands after setup start from the course root. Regenerate outputs in a copy to preserve the frozen artifacts.
 
 ## Setup
@@ -7,7 +9,7 @@ Use a clean [course checkout at 95401726](https://github.com/GMLR-Penn/cis6280-f
 The evaluation ran on macOS on an Apple M4 Pro with Python 3.12, MuJoCo 3.13.0, NumPy 2.5.3 and PyTorch 2.14.0. Only the course evaluator needs PyTorch during validation. The controller uses NumPy. The optional pilot and offline model replay used Python 3.10, NumPy 1.26.4, scikit-learn 1.6.1 and PyTorch 2.2.2.
 
 ```bash
-export TEAM="/absolute/path/to/team27"
+export TEAM="${TEAM:-/absolute/path/to/team27}"
 git clone https://github.com/GMLR-Penn/cis6280-final-project.git course
 cd course
 git checkout 9540172640099ac764e3eeca52d09265dbb018fb
@@ -149,6 +151,11 @@ Rebuild from the submitted Git checkout with Python, NumPy, ReportLab 5.1.0, pyp
 ```bash
 mkdir -p "$CACHE/submission"
 python "$TEAM/freeze_notebook.py" "$CACHE/submission/team27-frozen.ipynb"
-git -C "$TEAM" archive --format=zip --prefix=team27/ --output="$CACHE/submission/team27-code.zip" HEAD
+root="$(git -C "$TEAM" rev-parse --show-toplevel)"
+tree=HEAD
+if [ -n "$(git -C "$TEAM" rev-parse --show-prefix)" ]; then
+  tree=HEAD:team27
+fi
+git -C "$root" archive --format=zip --prefix=team27/ --output="$CACHE/submission/team27-code.zip" "$tree"
 python "$TEAM/report/build.py" --directory "$CACHE/submission"
 ```

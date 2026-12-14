@@ -2,7 +2,7 @@
 
 **Chenglin Cai and Daniel Mika · Team 27 · CIS 6280 · Training track**
 
-[Code](controller.py) · [Setup and commands](COMMANDS.md) · [Raw validation JSON](outputs/validation) · [Results](outputs/validation_summary.json) · [Timing](timing/README.md)
+[Start here · process and data](PROCESS.md) · [All 300 scenes](validation-scenes.csv) · [Code](controller.py) · [Setup and commands](COMMANDS.md) · [Raw validation JSON](outputs/validation) · [Results](outputs/validation_summary.json) · [Timing](timing/README.md)
 
 The controller estimates box dimensions and pickup centers from two 128 × 128 RGB images at reset. It plans every actuator command before the first grasp. Deterministic motion is especially useful in this environment because the goal, initial slots and camera poses are fixed. We tested whether grasp and release calibration improves the number of four-box holds and whether ranking alternative scripts with the supplied model can improve decisions.
 
@@ -28,7 +28,7 @@ The script averaged **2.554 more boxes** than the planner. A paired 95% bootstra
 
 ## Run the frozen code
 
-The runtime was frozen at `6516156509669d5610e81373d2e63d8503de35cc` before official validation. The later evidence commit adds reports, diagnostic scripts, experiments and the report generator. The six runtime files are byte-identical in both commits and in the companion notebook. The complete package includes additional data for the checks.
+The original local runtime was frozen at `6516156509669d5610e81373d2e63d8503de35cc` before official validation. The later evidence commit adds reports, diagnostic scripts, experiments and the report generator. The six runtime files are byte-identical in both commits and in the companion notebook. The complete package includes additional data for the checks.
 
 1. Follow the [setup](COMMANDS.md) using the unmodified [course code](https://github.com/GMLR-Penn/cis6280-final-project/tree/9540172640099ac764e3eeca52d09265dbb018fb).
 2. Run the following from the course root with `TEAM` set to this directory. The first two checks use archived inputs and do not simulate any scenes.
