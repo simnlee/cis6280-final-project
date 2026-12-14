@@ -1,0 +1,70 @@
+{
+ "code": "9540172640099ac764e3eeca52d09265dbb018fb",
+ "kind": "df",
+ "policy": "../../team27/camera.npz",
+ "world_model": null,
+ "config": {
+  "joint": true,
+  "delta": [
+   0,
+   0,
+   16
+  ],
+  "short_profile": 55,
+  "grip": {
+   "60x55": 0.17
+  }
+ },
+ "split": "val",
+ "goals": null,
+ "sample_seed": 0,
+ "seeds": [
+  102626,
+  102626
+ ],
+ "task": {
+  "target_count": 4,
+  "horizon": 1795,
+  "terminate_on_ground": false
+ },
+ "summary": {
+  "episodes": 1,
+  "success": 0.0,
+  "reached": {
+   "placed>=1": 1.0,
+   "placed>=2": 1.0,
+   "placed>=3": 1.0,
+   "placed>=4": 1.0
+  },
+  "max_placed_hist": {
+   "4": 1
+  },
+  "grasped": 1.0,
+  "lifted": 1.0,
+  "mean_steps_success": null,
+  "ground_fall_episodes": 0.0,
+  "mean_max_placed": 4.0
+ },
+ "wall_s": 12.0,
+ "episodes": [
+  {
+   "scene_seed": 102626,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 4,
+   "final_count": 3,
+   "first_placement_step": 299,
+   "ground_falls": 0,
+   "grasp_steps": 793,
+   "lifted_steps": 644,
+   "stage_steps": [
+    299,
+    644,
+    962,
+    1312
+   ],
+   "agent_s": 0.0,
+   "seconds": 10.4
+  }
+ ]
+}

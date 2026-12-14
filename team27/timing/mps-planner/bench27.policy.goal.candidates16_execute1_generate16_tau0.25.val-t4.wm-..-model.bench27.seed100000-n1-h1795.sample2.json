@@ -1,0 +1,65 @@
+{
+ "code": "9540172640099ac764e3eeca52d09265dbb018fb",
+ "kind": "goal",
+ "policy": "../bench27/policy.pt",
+ "world_model": "../model.pt",
+ "config": {
+  "candidates": 16,
+  "generate": 16,
+  "execute": 1,
+  "tau": 0.25
+ },
+ "split": "val",
+ "goals": "../bench27/goals.npz",
+ "sample_seed": 2,
+ "seeds": [
+  100035,
+  100035
+ ],
+ "task": {
+  "target_count": 4,
+  "horizon": 1795,
+  "terminate_on_ground": false
+ },
+ "summary": {
+  "episodes": 1,
+  "success": 0.0,
+  "reached": {
+   "placed>=1": 1.0,
+   "placed>=2": 1.0,
+   "placed>=3": 1.0,
+   "placed>=4": 0.0
+  },
+  "max_placed_hist": {
+   "3": 1
+  },
+  "grasped": 1.0,
+  "lifted": 1.0,
+  "mean_steps_success": null,
+  "ground_fall_episodes": 0.0,
+  "mean_max_placed": 3.0
+ },
+ "wall_s": 74.6,
+ "episodes": [
+  {
+   "scene_seed": 100035,
+   "success": false,
+   "steps": 1795,
+   "max_placed": 3,
+   "goal_index": 12,
+   "goals": 18,
+   "final_count": 3,
+   "first_placement_step": 266,
+   "ground_falls": 0,
+   "grasp_steps": 708,
+   "lifted_steps": 506,
+   "stage_steps": [
+    266,
+    657,
+    1027
+   ],
+   "agent_s": 55.5,
+   "seconds": 69.8
+  }
+ ]
+}

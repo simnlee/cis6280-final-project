@@ -1,0 +1,23 @@
+{
+  "config": {
+    "calibration": "camera.npz",
+    "joint": true,
+    "delta": [
+      0,
+      0,
+      16
+    ],
+    "short_profile": 55,
+    "grip": {
+      "60x55": 0.17
+    }
+  },
+  "calibration_sha256": "3f147496fa8fd294472e2a45334adad09d1cc68527100530f8769cd439dfb44e",
+  "goal_sha256": "6adf572e80c70ecc24bc03814cf15c9f6fbe5ca9906f4b58e2980d2c1bb44360",
+  "offsets_mm": [
+    0,
+    -7,
+    7
+  ],
+  "inputs_sha256": "6ec429f110256a337e49673f1d0a6baf3066b8c4bf5e09f9fa57a6b831dc71ce"
+}

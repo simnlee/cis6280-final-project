@@ -1,0 +1,28 @@
+{
+  "calibration.npz": {
+    "n": 256,
+    "correct": [
+      981,
+      1000
+    ],
+    "perfect": [
+      213,
+      234
+    ],
+    "helped": 21,
+    "hurt": 2
+  },
+  "camera.npz": {
+    "n": 256,
+    "correct": [
+      1009,
+      1016
+    ],
+    "perfect": [
+      241,
+      249
+    ],
+    "helped": 8,
+    "hurt": 1
+  }
+}

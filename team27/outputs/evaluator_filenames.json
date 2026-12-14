@@ -1,0 +1,26 @@
+{
+  "outputs/validation/script-seed0.json": {
+    "original": "team27.camera.df.delta[0, 0, 16]_grip{'60x55': 0.17}_jointTrue_short_profile55.val-t4.seed100000-n300-h1795.json",
+    "sha256": "9e2214eb3d82e8b8200c72c439f614b0075b65da269e2f97ee009ff2793b9729"
+  },
+  "outputs/validation/script-seed2.json": {
+    "original": "team27.camera.df.delta[0, 0, 16]_grip{'60x55': 0.17}_jointTrue_short_profile55.val-t4.seed100000-n300-h1795.sample2.json",
+    "sha256": "d8ba08509ad43dab57b4e7ad9e71ce554b6cc210c4d3d0800d7053ffb75419d3"
+  },
+  "outputs/validation/script-seed3.json": {
+    "original": "team27.camera.df.delta[0, 0, 16]_grip{'60x55': 0.17}_jointTrue_short_profile55.val-t4.seed100000-n300-h1795.sample3.json",
+    "sha256": "3d8f10827d741029a09048084c816e9a300924569e193457d1b26600854f1aca"
+  },
+  "timing/mps-script/script-seed0.json": {
+    "original": "bench27.camera.df.delta[0, 0, 16]_grip{'60x55': 0.17}_jointTrue_short_profile55.val-t4.seed100000-n3-h1795.json",
+    "sha256": "1381e430f6e96aeaabc3d4237e92078b18f6843be5f4bb54ba58f43d0cf8b39a"
+  },
+  "timing/mps-script/script-seed2.json": {
+    "original": "bench27.camera.df.delta[0, 0, 16]_grip{'60x55': 0.17}_jointTrue_short_profile55.val-t4.seed100000-n3-h1795.sample2.json",
+    "sha256": "809fb7b4e13b5e7dc9325875d221e999f706ff7a00045374fe65da0228072fa6"
+  },
+  "timing/mps-script/script-seed3.json": {
+    "original": "bench27.camera.df.delta[0, 0, 16]_grip{'60x55': 0.17}_jointTrue_short_profile55.val-t4.seed100000-n3-h1795.sample3.json",
+    "sha256": "e244cb3aa1c6c037a7c6d366e6a7ac5e737474aba9f235f9959d295e10bc3ea8"
+  }
+}

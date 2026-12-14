@@ -1,0 +1,50 @@
+{
+  "scene": 415000,
+  "split": "train",
+  "tried": [
+    415000
+  ],
+  "settings": {
+    "calibration": "camera.npz",
+    "joint": true,
+    "delta": [
+      0,
+      0,
+      16
+    ],
+    "short_profile": 55,
+    "grip": {
+      "60x55": 0.17
+    }
+  },
+  "mujoco": "3.13.0",
+  "cameras": [
+    "front",
+    "side"
+  ],
+  "input_px": 128,
+  "seconds_per_control": 0.1,
+  "hold_controls": 10,
+  "frames": {
+    "01-start": {
+      "step": 0,
+      "tower": 0
+    },
+    "02-carry": {
+      "step": 156,
+      "tower": 0
+    },
+    "03-pair": {
+      "step": 643,
+      "tower": 2
+    },
+    "04-approach": {
+      "step": 1248,
+      "tower": 3
+    },
+    "05-complete": {
+      "step": 1346,
+      "tower": 4
+    }
+  }
+}

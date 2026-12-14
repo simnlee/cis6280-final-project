@@ -1,0 +1,286 @@
+{
+  "scene": 412003,
+  "split": "train",
+  "mujoco": "3.13.0",
+  "seconds_per_control": 0.1,
+  "frame_delay_controls": 35,
+  "methods": "Each step counts controls already executed. First release is just before the first opening command. First lift requires >5 mm clearance. Contact events are tracked through the captured frame. Center coordinates refer to the first selected box. Count means the largest connected tower at this instant.",
+  "before": {
+    "options": {
+      "calibration": "camera.npz",
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "joint": true
+    },
+    "initial_rgb_sha256": "2c75f38ce0f70ec07800556287af819ffadf3e02d51c1b97a9d641fe4894dd54",
+    "slot": 3,
+    "material": "blue",
+    "estimated_wh_mm": [
+      60.0,
+      55.0
+    ],
+    "true_wh_mm": [
+      60,
+      55
+    ],
+    "target_xy_mm": [
+      160.0,
+      0.0
+    ],
+    "initial": {
+      "step": 0,
+      "count": 0,
+      "center_mm": [
+        -339.03,
+        155.17,
+        27.49
+      ],
+      "target_distance_xy_mm": 522.6,
+      "in_hand_contact": false,
+      "on_table": true
+    },
+    "last_hand_contact": {
+      "step": 298,
+      "count": 0,
+      "center_mm": [
+        14.52,
+        22.83,
+        29.99
+      ],
+      "target_distance_xy_mm": 147.26,
+      "in_hand_contact": true,
+      "on_table": true
+    },
+    "first_lift": {
+      "step": 103,
+      "count": 0,
+      "center_mm": [
+        -356.96,
+        148.48,
+        38.93
+      ],
+      "target_distance_xy_mm": 537.86,
+      "in_hand_contact": true,
+      "on_table": false
+    },
+    "carry": {
+      "step": 126,
+      "count": 0,
+      "center_mm": [
+        -370.09,
+        143.07,
+        173.19
+      ],
+      "target_distance_xy_mm": 549.06,
+      "in_hand_contact": true,
+      "on_table": false
+    },
+    "return_to_table": {
+      "step": 207,
+      "count": 0,
+      "center_mm": [
+        38.16,
+        35.86,
+        40.31
+      ],
+      "target_distance_xy_mm": 127.01,
+      "in_hand_contact": false,
+      "on_table": true
+    },
+    "lower": {
+      "step": 226,
+      "count": 0,
+      "center_mm": [
+        18.2,
+        24.79,
+        29.99
+      ],
+      "target_distance_xy_mm": 143.95,
+      "in_hand_contact": false,
+      "on_table": true
+    },
+    "first_release": {
+      "step": 294,
+      "count": 0,
+      "center_mm": [
+        15.01,
+        23.07,
+        29.97
+      ],
+      "target_distance_xy_mm": 146.81,
+      "in_hand_contact": true,
+      "on_table": true
+    },
+    "frame": {
+      "step": 329,
+      "count": 0,
+      "center_mm": [
+        14.52,
+        22.83,
+        29.99
+      ],
+      "target_distance_xy_mm": 147.26,
+      "in_hand_contact": false,
+      "on_table": true
+    },
+    "peak": 1,
+    "final": {
+      "step": 1795,
+      "count": 1,
+      "center_mm": [
+        14.52,
+        22.83,
+        29.99
+      ],
+      "target_distance_xy_mm": 147.26,
+      "in_hand_contact": false,
+      "on_table": true
+    },
+    "held_four": false,
+    "hold_controls": 0
+  },
+  "after": {
+    "options": {
+      "calibration": "camera.npz",
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "joint": true,
+      "short_profile": 55,
+      "grip": {
+        "60x55": 0.17
+      }
+    },
+    "initial_rgb_sha256": "2c75f38ce0f70ec07800556287af819ffadf3e02d51c1b97a9d641fe4894dd54",
+    "slot": 3,
+    "material": "blue",
+    "estimated_wh_mm": [
+      60.0,
+      55.0
+    ],
+    "true_wh_mm": [
+      60,
+      55
+    ],
+    "target_xy_mm": [
+      160.0,
+      0.0
+    ],
+    "initial": {
+      "step": 0,
+      "count": 0,
+      "center_mm": [
+        -339.03,
+        155.17,
+        27.49
+      ],
+      "target_distance_xy_mm": 522.6,
+      "in_hand_contact": false,
+      "on_table": true
+    },
+    "last_hand_contact": {
+      "step": 306,
+      "count": 0,
+      "center_mm": [
+        161.31,
+        3.19,
+        27.54
+      ],
+      "target_distance_xy_mm": 3.45,
+      "in_hand_contact": true,
+      "on_table": true
+    },
+    "first_lift": {
+      "step": 102,
+      "count": 0,
+      "center_mm": [
+        -338.24,
+        155.67,
+        35.98
+      ],
+      "target_distance_xy_mm": 522.0,
+      "in_hand_contact": true,
+      "on_table": false
+    },
+    "carry": {
+      "step": 125,
+      "count": 0,
+      "center_mm": [
+        -339.81,
+        155.98,
+        168.59
+      ],
+      "target_distance_xy_mm": 523.58,
+      "in_hand_contact": true,
+      "on_table": false
+    },
+    "lower": {
+      "step": 225,
+      "count": 0,
+      "center_mm": [
+        158.68,
+        3.5,
+        166.01
+      ],
+      "target_distance_xy_mm": 3.74,
+      "in_hand_contact": true,
+      "on_table": false
+    },
+    "return_to_table": {
+      "step": 291,
+      "count": 0,
+      "center_mm": [
+        158.2,
+        4.31,
+        34.62
+      ],
+      "target_distance_xy_mm": 4.67,
+      "in_hand_contact": true,
+      "on_table": true
+    },
+    "first_release": {
+      "step": 293,
+      "count": 0,
+      "center_mm": [
+        158.45,
+        4.06,
+        33.19
+      ],
+      "target_distance_xy_mm": 4.34,
+      "in_hand_contact": true,
+      "on_table": true
+    },
+    "frame": {
+      "step": 328,
+      "count": 1,
+      "center_mm": [
+        161.18,
+        3.17,
+        27.49
+      ],
+      "target_distance_xy_mm": 3.38,
+      "in_hand_contact": false,
+      "on_table": true
+    },
+    "peak": 4,
+    "final": {
+      "step": 1341,
+      "count": 4,
+      "center_mm": [
+        168.41,
+        7.62,
+        27.44
+      ],
+      "target_distance_xy_mm": 11.34,
+      "in_hand_contact": false,
+      "on_table": true
+    },
+    "held_four": true,
+    "hold_controls": 10
+  }
+}

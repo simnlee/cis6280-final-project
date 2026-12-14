@@ -1,0 +1,16 @@
+{
+  "matched_episodes": 9,
+  "script_episodes_excluded": 891,
+  "planner_mean_agent_s": 53.37777777777778,
+  "script_mean_agent_s": 0.0,
+  "ratio_from_rounded_json": 0.0,
+  "ratio_upper_bound_due_to_rounding": 0.0009375976664235858,
+  "validation_bound_with_observed_subset": {
+    "script_episodes": 900,
+    "planner_episodes_measured": 9,
+    "planner_episodes_unmeasured": 891,
+    "mean_planner_s_lower_bound": 0.5332777777777779,
+    "mean_script_s_upper_bound": 0.051222222222222225,
+    "ratio_upper_bound": 0.09605167204917178
+  }
+}

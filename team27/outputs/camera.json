@@ -1,0 +1,88 @@
+{
+  "original": {
+    "scenes": 256,
+    "width_correct": 981,
+    "height_correct": 1024,
+    "all_sizes_correct": 213,
+    "width_by_slot": [
+      0.98828125,
+      0.85546875,
+      0.99609375,
+      0.9921875
+    ],
+    "xy_mm_p50_p90": [
+      0.4459610347178903,
+      0.968625862946856
+    ]
+  },
+  "n193_v1": {
+    "scenes": 256,
+    "width_correct": 886,
+    "height_correct": 1024,
+    "all_sizes_correct": 141,
+    "width_by_slot": [
+      0.97265625,
+      0.796875,
+      0.94921875,
+      0.7421875
+    ],
+    "xy_mm_p50_p90": [
+      1.0778920167949624,
+      2.431711675813388
+    ]
+  },
+  "n193_v2": {
+    "scenes": 256,
+    "width_correct": 987,
+    "height_correct": 1024,
+    "all_sizes_correct": 219,
+    "width_by_slot": [
+      0.984375,
+      0.90234375,
+      1.0,
+      0.96875
+    ],
+    "xy_mm_p50_p90": [
+      0.4186458629588996,
+      0.9481555199361983
+    ]
+  },
+  "n1024_v1": {
+    "scenes": 256,
+    "width_correct": 922,
+    "height_correct": 1024,
+    "all_sizes_correct": 164,
+    "width_by_slot": [
+      0.98828125,
+      0.8125,
+      0.98046875,
+      0.8203125
+    ],
+    "xy_mm_p50_p90": [
+      0.9165796982746512,
+      2.0739350634138396
+    ]
+  },
+  "n1024_v2": {
+    "scenes": 256,
+    "width_correct": 1009,
+    "height_correct": 1024,
+    "all_sizes_correct": 241,
+    "width_by_slot": [
+      0.99609375,
+      0.94921875,
+      1.0,
+      0.99609375
+    ],
+    "xy_mm_p50_p90": [
+      0.3240699119304321,
+      0.7053955857273521
+    ]
+  },
+  "split": {
+    "start": 420000,
+    "train_end": 421274,
+    "test_start": 421275,
+    "end": 421593
+  }
+}

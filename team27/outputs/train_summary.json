@@ -1,0 +1,570 @@
+{
+  "train_heights": {
+    "default": {
+      "n": 36,
+      "peak": 3.861111111111111,
+      "end": 3.138888888888889,
+      "held": 22,
+      "reached": 31,
+      "reference": "default",
+      "peak_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "hold_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "held_wins": 0,
+      "held_losses": 0
+    },
+    "gap08": {
+      "n": 36,
+      "peak": 3.9166666666666665,
+      "end": 3.111111111111111,
+      "held": 23,
+      "reached": 33,
+      "reference": "default",
+      "peak_delta_ci": [
+        0.0,
+        0.1388888888888889
+      ],
+      "hold_delta_ci": [
+        -0.05555555555555555,
+        0.1388888888888889
+      ],
+      "held_wins": 2,
+      "held_losses": 1
+    },
+    "gap10": {
+      "n": 36,
+      "peak": 3.9166666666666665,
+      "end": 3.5,
+      "held": 27,
+      "reached": 33,
+      "reference": "default",
+      "peak_delta_ci": [
+        0.0,
+        0.1388888888888889
+      ],
+      "hold_delta_ci": [
+        0.027777777777777776,
+        0.25
+      ],
+      "held_wins": 5,
+      "held_losses": 0
+    },
+    "gap14": {
+      "n": 36,
+      "peak": 3.9166666666666665,
+      "end": 3.8333333333333335,
+      "held": 33,
+      "reached": 33,
+      "reference": "default",
+      "peak_delta_ci": [
+        0.0,
+        0.1388888888888889
+      ],
+      "hold_delta_ci": [
+        0.16666666666666666,
+        0.4722222222222222
+      ],
+      "held_wins": 11,
+      "held_losses": 0
+    }
+  },
+  "tall": {
+    "default": {
+      "n": 26,
+      "peak": 3.730769230769231,
+      "end": 2.923076923076923,
+      "held": 14,
+      "reached": 19,
+      "reference": "default",
+      "peak_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "hold_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "held_wins": 0,
+      "held_losses": 0
+    },
+    "z14x0": {
+      "n": 26,
+      "peak": 3.730769230769231,
+      "end": 3.4615384615384617,
+      "held": 19,
+      "reached": 20,
+      "reference": "default",
+      "peak_delta_ci": [
+        -0.11538461538461539,
+        0.11538461538461539
+      ],
+      "hold_delta_ci": [
+        0.038461538461538464,
+        0.34615384615384615
+      ],
+      "held_wins": 5,
+      "held_losses": 0
+    },
+    "z19x0": {
+      "n": 26,
+      "peak": 3.769230769230769,
+      "end": 3.423076923076923,
+      "held": 19,
+      "reached": 20,
+      "reference": "default",
+      "peak_delta_ci": [
+        0.0,
+        0.11538461538461539
+      ],
+      "hold_delta_ci": [
+        0.038461538461538464,
+        0.34615384615384615
+      ],
+      "held_wins": 5,
+      "held_losses": 0
+    },
+    "z23x0": {
+      "n": 26,
+      "peak": 3.769230769230769,
+      "end": 3.423076923076923,
+      "held": 19,
+      "reached": 20,
+      "reference": "default",
+      "peak_delta_ci": [
+        0.0,
+        0.11538461538461539
+      ],
+      "hold_delta_ci": [
+        0.038461538461538464,
+        0.34615384615384615
+      ],
+      "held_wins": 5,
+      "held_losses": 0
+    },
+    "z18x6": {
+      "n": 26,
+      "peak": 3.769230769230769,
+      "end": 3.423076923076923,
+      "held": 19,
+      "reached": 20,
+      "reference": "default",
+      "peak_delta_ci": [
+        0.0,
+        0.11538461538461539
+      ],
+      "hold_delta_ci": [
+        0.038461538461538464,
+        0.34615384615384615
+      ],
+      "held_wins": 5,
+      "held_losses": 0
+    },
+    "z22x6": {
+      "n": 26,
+      "peak": 3.769230769230769,
+      "end": 3.423076923076923,
+      "held": 19,
+      "reached": 20,
+      "reference": "default",
+      "peak_delta_ci": [
+        0.0,
+        0.11538461538461539
+      ],
+      "hold_delta_ci": [
+        0.038461538461538464,
+        0.34615384615384615
+      ],
+      "held_wins": 5,
+      "held_losses": 0
+    },
+    "z18x3": {
+      "n": 26,
+      "peak": 3.769230769230769,
+      "end": 3.423076923076923,
+      "held": 19,
+      "reached": 20,
+      "reference": "default",
+      "peak_delta_ci": [
+        0.0,
+        0.11538461538461539
+      ],
+      "hold_delta_ci": [
+        0.038461538461538464,
+        0.34615384615384615
+      ],
+      "held_wins": 5,
+      "held_losses": 0
+    },
+    "z14x6": {
+      "n": 26,
+      "peak": 3.769230769230769,
+      "end": 3.4615384615384617,
+      "held": 19,
+      "reached": 20,
+      "reference": "default",
+      "peak_delta_ci": [
+        0.0,
+        0.11538461538461539
+      ],
+      "hold_delta_ci": [
+        0.038461538461538464,
+        0.34615384615384615
+      ],
+      "held_wins": 5,
+      "held_losses": 0
+    }
+  },
+  "selection": {
+    "uniform14": {
+      "n": 42,
+      "peak": 3.8095238095238093,
+      "end": 3.6904761904761907,
+      "held": 37,
+      "reached": 37,
+      "reference": "uniform14",
+      "peak_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "hold_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "held_wins": 0,
+      "held_losses": 0
+    },
+    "uniform18": {
+      "n": 42,
+      "peak": 3.857142857142857,
+      "end": 3.7857142857142856,
+      "held": 38,
+      "reached": 39,
+      "reference": "uniform14",
+      "peak_delta_ci": [
+        -0.047619047619047616,
+        0.14285714285714285
+      ],
+      "hold_delta_ci": [
+        0.0,
+        0.07142857142857142
+      ],
+      "held_wins": 1,
+      "held_losses": 0
+    },
+    "uniform22": {
+      "n": 42,
+      "peak": 3.857142857142857,
+      "end": 3.761904761904762,
+      "held": 39,
+      "reached": 39,
+      "reference": "uniform14",
+      "peak_delta_ci": [
+        0.0,
+        0.11904761904761904
+      ],
+      "hold_delta_ci": [
+        0.0,
+        0.11904761904761904
+      ],
+      "held_wins": 2,
+      "held_losses": 0
+    },
+    "adapt": {
+      "n": 42,
+      "peak": 3.8333333333333335,
+      "end": 3.6904761904761907,
+      "held": 37,
+      "reached": 38,
+      "reference": "uniform14",
+      "peak_delta_ci": [
+        0.0,
+        0.07142857142857142
+      ],
+      "hold_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "held_wins": 0,
+      "held_losses": 0
+    },
+    "adaptxy": {
+      "n": 42,
+      "peak": 3.8333333333333335,
+      "end": 3.738095238095238,
+      "held": 37,
+      "reached": 38,
+      "reference": "uniform14",
+      "peak_delta_ci": [
+        0.0,
+        0.07142857142857142
+      ],
+      "hold_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "held_wins": 0,
+      "held_losses": 0
+    },
+    "initial14": {
+      "n": 42,
+      "peak": 3.8095238095238093,
+      "end": 3.5714285714285716,
+      "held": 35,
+      "reached": 36,
+      "reference": "uniform14",
+      "peak_delta_ci": [
+        -0.14285714285714285,
+        0.11904761904761904
+      ],
+      "hold_delta_ci": [
+        -0.14285714285714285,
+        0.047619047619047616
+      ],
+      "held_wins": 1,
+      "held_losses": 3
+    }
+  },
+  "refine": {
+    "standard": {
+      "n": 44,
+      "peak": 3.8181818181818183,
+      "end": 3.727272727272727,
+      "held": 39,
+      "reached": 39,
+      "reference": "standard",
+      "peak_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "hold_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "held_wins": 0,
+      "held_losses": 0
+    },
+    "compact": {
+      "n": 44,
+      "peak": 3.977272727272727,
+      "end": 3.9318181818181817,
+      "held": 43,
+      "reached": 43,
+      "reference": "standard",
+      "peak_delta_ci": [
+        0.022727272727272728,
+        0.3181818181818182
+      ],
+      "hold_delta_ci": [
+        0.022727272727272728,
+        0.18181818181818182
+      ],
+      "held_wins": 4,
+      "held_losses": 0
+    },
+    "low": {
+      "n": 44,
+      "peak": 3.977272727272727,
+      "end": 3.9545454545454546,
+      "held": 43,
+      "reached": 43,
+      "reference": "standard",
+      "peak_delta_ci": [
+        0.022727272727272728,
+        0.3181818181818182
+      ],
+      "hold_delta_ci": [
+        0.022727272727272728,
+        0.18181818181818182
+      ],
+      "held_wins": 4,
+      "held_losses": 0
+    },
+    "lift": {
+      "n": 44,
+      "peak": 3.9545454545454546,
+      "end": 3.8636363636363638,
+      "held": 41,
+      "reached": 42,
+      "reference": "standard",
+      "peak_delta_ci": [
+        0.0,
+        0.3181818181818182
+      ],
+      "hold_delta_ci": [
+        -0.06818181818181818,
+        0.1590909090909091
+      ],
+      "held_wins": 4,
+      "held_losses": 2
+    }
+  },
+  "ablate": {
+    "full": {
+      "n": 64,
+      "peak": 3.9375,
+      "end": 3.921875,
+      "held": 62,
+      "reached": 62,
+      "reference": "full",
+      "peak_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "hold_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "held_wins": 0,
+      "held_losses": 0
+    },
+    "original_pose": {
+      "n": 64,
+      "peak": 3.875,
+      "end": 3.8125,
+      "held": 59,
+      "reached": 59,
+      "reference": "full",
+      "peak_delta_ci": [
+        -0.140625,
+        0.0
+      ],
+      "hold_delta_ci": [
+        -0.109375,
+        0.0
+      ],
+      "held_wins": 0,
+      "held_losses": 3
+    },
+    "low_release": {
+      "n": 64,
+      "peak": 3.875,
+      "end": 3.109375,
+      "held": 37,
+      "reached": 56,
+      "reference": "full",
+      "peak_delta_ci": [
+        -0.15625,
+        0.015625
+      ],
+      "hold_delta_ci": [
+        -0.515625,
+        -0.265625
+      ],
+      "held_wins": 0,
+      "held_losses": 25
+    },
+    "no_joint": {
+      "n": 64,
+      "peak": 3.9375,
+      "end": 3.921875,
+      "held": 62,
+      "reached": 62,
+      "reference": "full",
+      "peak_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "hold_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "held_wins": 0,
+      "held_losses": 0
+    },
+    "old_fit": {
+      "n": 64,
+      "peak": 3.9375,
+      "end": 3.875,
+      "held": 60,
+      "reached": 60,
+      "reference": "full",
+      "peak_delta_ci": [
+        -0.109375,
+        0.109375
+      ],
+      "hold_delta_ci": [
+        -0.109375,
+        0.046875
+      ],
+      "held_wins": 2,
+      "held_losses": 4
+    },
+    "fixed_xy": {
+      "n": 64,
+      "peak": 3.5625,
+      "end": 3.109375,
+      "held": 37,
+      "reached": 39,
+      "reference": "full",
+      "peak_delta_ci": [
+        -0.53125,
+        -0.21875
+      ],
+      "hold_delta_ci": [
+        -0.515625,
+        -0.265625
+      ],
+      "held_wins": 0,
+      "held_losses": 25
+    },
+    "no_width_order": {
+      "n": 64,
+      "peak": 3.984375,
+      "end": 3.96875,
+      "held": 63,
+      "reached": 63,
+      "reference": "full",
+      "peak_delta_ci": [
+        0.0,
+        0.125
+      ],
+      "hold_delta_ci": [
+        0.0,
+        0.046875
+      ],
+      "held_wins": 1,
+      "held_losses": 0
+    },
+    "single_profile": {
+      "n": 64,
+      "peak": 3.96875,
+      "end": 3.953125,
+      "held": 63,
+      "reached": 63,
+      "reference": "full",
+      "peak_delta_ci": [
+        -0.0625,
+        0.15625
+      ],
+      "hold_delta_ci": [
+        -0.03125,
+        0.078125
+      ],
+      "held_wins": 2,
+      "held_losses": 1
+    },
+    "pilot": {
+      "n": 64,
+      "peak": 3.71875,
+      "end": 2.59375,
+      "held": 29,
+      "reached": 49,
+      "reference": "full",
+      "peak_delta_ci": [
+        -0.390625,
+        -0.062109375000005684
+      ],
+      "hold_delta_ci": [
+        -0.65625,
+        -0.375
+      ],
+      "held_wins": 2,
+      "held_losses": 35
+    }
+  }
+}

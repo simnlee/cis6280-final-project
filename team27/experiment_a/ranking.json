@@ -1,0 +1,723 @@
+{
+  "report": {
+    "n": 32,
+    "goal_examples": 45,
+    "choose_lower": 1,
+    "peak": {
+      "default": 3.78125,
+      "lower": 3.75,
+      "uniform_expected": 3.765625,
+      "ranked": 3.78125,
+      "oracle_bound": 3.78125,
+      "different": 1,
+      "wins": 0,
+      "losses": 0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "held": {
+      "default": 0.5625,
+      "lower": 0.40625,
+      "uniform_expected": 0.484375,
+      "ranked": 0.5625,
+      "oracle_bound": 0.59375,
+      "different": 7,
+      "wins": 0,
+      "losses": 0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "last": {
+      "default": 3.0625,
+      "lower": 2.4375,
+      "uniform_expected": 2.75,
+      "ranked": 3.0625,
+      "oracle_bound": 3.09375,
+      "different": 11,
+      "wins": 0,
+      "losses": 0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "episodes": [
+    {
+      "train_scene": 400400,
+      "decision_step": 1320,
+      "options": [
+        {
+          "peak": 3,
+          "last": 1,
+          "held": false
+        },
+        {
+          "peak": 3,
+          "last": 1,
+          "held": false
+        }
+      ],
+      "distances": [
+        8.62930965423584,
+        8.986373901367188
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400401,
+      "decision_step": 1325,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 2,
+          "held": false
+        }
+      ],
+      "distances": [
+        8.14195442199707,
+        8.364396095275879
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400402,
+      "decision_step": 1305,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        }
+      ],
+      "distances": [
+        11.082951545715332,
+        11.401861190795898
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400404,
+      "decision_step": 1305,
+      "options": [
+        {
+          "peak": 3,
+          "last": 3,
+          "held": false
+        },
+        {
+          "peak": 3,
+          "last": 3,
+          "held": false
+        }
+      ],
+      "distances": [
+        9.730140686035156,
+        9.979574203491211
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400405,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 3,
+          "last": 3,
+          "held": false
+        },
+        {
+          "peak": 3,
+          "last": 3,
+          "held": false
+        }
+      ],
+      "distances": [
+        9.577144622802734,
+        9.80892276763916
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400406,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        }
+      ],
+      "distances": [
+        8.499143600463867,
+        8.739388465881348
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400410,
+      "decision_step": 1335,
+      "options": [
+        {
+          "peak": 4,
+          "last": 2,
+          "held": false
+        },
+        {
+          "peak": 4,
+          "last": 2,
+          "held": false
+        }
+      ],
+      "distances": [
+        13.092328071594238,
+        13.17835807800293
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400411,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 1,
+          "held": false
+        }
+      ],
+      "distances": [
+        9.555920600891113,
+        9.869384765625
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400412,
+      "decision_step": 1340,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        }
+      ],
+      "distances": [
+        9.09080696105957,
+        9.342775344848633
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400413,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        }
+      ],
+      "distances": [
+        9.514032363891602,
+        9.786538124084473
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400415,
+      "decision_step": 1305,
+      "options": [
+        {
+          "peak": 3,
+          "last": 2,
+          "held": false
+        },
+        {
+          "peak": 3,
+          "last": 2,
+          "held": false
+        }
+      ],
+      "distances": [
+        9.65170669555664,
+        9.674299240112305
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400417,
+      "decision_step": 1305,
+      "options": [
+        {
+          "peak": 4,
+          "last": 2,
+          "held": false
+        },
+        {
+          "peak": 4,
+          "last": 1,
+          "held": false
+        }
+      ],
+      "distances": [
+        9.83383560180664,
+        10.100685119628906
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400419,
+      "decision_step": 1345,
+      "options": [
+        {
+          "peak": 2,
+          "last": 1,
+          "held": false
+        },
+        {
+          "peak": 2,
+          "last": 1,
+          "held": false
+        }
+      ],
+      "distances": [
+        10.717206001281738,
+        10.772107124328613
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400420,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 4,
+          "last": 3,
+          "held": false
+        },
+        {
+          "peak": 4,
+          "last": 1,
+          "held": false
+        }
+      ],
+      "distances": [
+        11.577735900878906,
+        11.902752876281738
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400421,
+      "decision_step": 1305,
+      "options": [
+        {
+          "peak": 4,
+          "last": 3,
+          "held": false
+        },
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        }
+      ],
+      "distances": [
+        8.673051834106445,
+        9.016499519348145
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400422,
+      "decision_step": 1315,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        }
+      ],
+      "distances": [
+        8.889138221740723,
+        9.189655303955078
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400423,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 1,
+          "held": false
+        }
+      ],
+      "distances": [
+        10.14127254486084,
+        10.438847541809082
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400424,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        }
+      ],
+      "distances": [
+        8.746261596679688,
+        9.062030792236328
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400425,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        }
+      ],
+      "distances": [
+        11.818208694458008,
+        11.802482604980469
+      ],
+      "chosen": 1
+    },
+    {
+      "train_scene": 400427,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        }
+      ],
+      "distances": [
+        8.671119689941406,
+        8.982086181640625
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400428,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 1,
+          "held": false
+        }
+      ],
+      "distances": [
+        8.353800773620605,
+        8.553977966308594
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400430,
+      "decision_step": 1335,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        }
+      ],
+      "distances": [
+        8.507822036743164,
+        8.812356948852539
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400431,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 3,
+          "last": 1,
+          "held": false
+        },
+        {
+          "peak": 3,
+          "last": 0,
+          "held": false
+        }
+      ],
+      "distances": [
+        8.541658401489258,
+        8.750537872314453
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400432,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 4,
+          "last": 1,
+          "held": false
+        },
+        {
+          "peak": 3,
+          "last": 1,
+          "held": false
+        }
+      ],
+      "distances": [
+        9.52800178527832,
+        9.848089218139648
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400433,
+      "decision_step": 1335,
+      "options": [
+        {
+          "peak": 4,
+          "last": 2,
+          "held": false
+        },
+        {
+          "peak": 4,
+          "last": 1,
+          "held": false
+        }
+      ],
+      "distances": [
+        8.709779739379883,
+        8.949647903442383
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400434,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 2,
+          "held": false
+        }
+      ],
+      "distances": [
+        8.255233764648438,
+        8.67718505859375
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400435,
+      "decision_step": 1340,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        }
+      ],
+      "distances": [
+        8.832429885864258,
+        9.14029312133789
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400436,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 4,
+          "last": 1,
+          "held": false
+        },
+        {
+          "peak": 4,
+          "last": 1,
+          "held": false
+        }
+      ],
+      "distances": [
+        10.715779304504395,
+        11.198251724243164
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400439,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        }
+      ],
+      "distances": [
+        8.964622497558594,
+        9.313802719116211
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400440,
+      "decision_step": 1310,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        }
+      ],
+      "distances": [
+        11.849750518798828,
+        12.2012939453125
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400441,
+      "decision_step": 1320,
+      "options": [
+        {
+          "peak": 4,
+          "last": 1,
+          "held": false
+        },
+        {
+          "peak": 4,
+          "last": 1,
+          "held": false
+        }
+      ],
+      "distances": [
+        8.412084579467773,
+        8.604337692260742
+      ],
+      "chosen": 0
+    },
+    {
+      "train_scene": 400442,
+      "decision_step": 1320,
+      "options": [
+        {
+          "peak": 4,
+          "last": 4,
+          "held": true
+        },
+        {
+          "peak": 4,
+          "last": 1,
+          "held": false
+        }
+      ],
+      "distances": [
+        8.775629043579102,
+        9.058740615844727
+      ],
+      "chosen": 0
+    }
+  ]
+}

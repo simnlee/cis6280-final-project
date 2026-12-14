@@ -1,0 +1,107 @@
+{
+  "full": {
+    "calibration": "camera.npz",
+    "joint": true,
+    "delta": [
+      0,
+      0,
+      16
+    ],
+    "short_profile": 55,
+    "grip": {
+      "60x55": 0.17
+    }
+  },
+  "original_pose": {
+    "calibration": "camera.npz",
+    "joint": true,
+    "delta": [
+      0,
+      0,
+      16
+    ]
+  },
+  "low_release": {
+    "calibration": "camera.npz",
+    "joint": true,
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "short_profile": 55,
+    "grip": {
+      "60x55": 0.17
+    }
+  },
+  "no_joint": {
+    "calibration": "camera.npz",
+    "joint": false,
+    "delta": [
+      0,
+      0,
+      16
+    ],
+    "short_profile": 55,
+    "grip": {
+      "60x55": 0.17
+    }
+  },
+  "old_fit": {
+    "calibration": "calibration.npz",
+    "joint": true,
+    "delta": [
+      0,
+      0,
+      16
+    ],
+    "short_profile": 55,
+    "grip": {
+      "60x55": 0.17
+    }
+  },
+  "fixed_xy": {
+    "calibration": "camera.npz",
+    "joint": true,
+    "delta": [
+      0,
+      0,
+      16
+    ],
+    "short_profile": 55,
+    "grip": {
+      "60x55": 0.17
+    },
+    "nominal_xy": true
+  },
+  "no_width_order": {
+    "calibration": "camera.npz",
+    "joint": true,
+    "delta": [
+      0,
+      0,
+      16
+    ],
+    "short_profile": 55,
+    "grip": {
+      "60x55": 0.17
+    },
+    "order": "short"
+  },
+  "single_profile": {
+    "calibration": "camera.npz",
+    "joint": true,
+    "delta": [
+      0,
+      0,
+      16
+    ],
+    "short_profile": 55,
+    "grip": {
+      "60x55": 0.17
+    },
+    "order": "short",
+    "fixed_width": 55
+  },
+  "pilot": {}
+}

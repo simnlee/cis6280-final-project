@@ -1,0 +1,140 @@
+{
+  "single": {
+    "n": 900,
+    "peak": 1.2677777777777777,
+    "scene_ci": [
+      1.2066666666666668,
+      1.3288888888888888
+    ],
+    "end": 1.0244444444444445,
+    "held": 0.006666666666666667,
+    "steps": 1792.8877777777777,
+    "peak_by_seed": [
+      1.2133333333333334,
+      1.28,
+      1.31
+    ],
+    "peak_sum": 1141,
+    "peak_histogram": [
+      167,
+      412,
+      244,
+      67,
+      10
+    ],
+    "end_histogram": [
+      217,
+      482,
+      169,
+      26,
+      6
+    ],
+    "held_count": 6,
+    "reached_not_held": 4,
+    "fallen_by_end": 177,
+    "mean_rounded_agent_s": 283.9743333333333,
+    "seconds": 7829.3,
+    "disagreements": 261,
+    "different_end": 236,
+    "by_seed": [
+      {
+        "seed": 0,
+        "held": 1,
+        "end": 0.9333333333333333,
+        "peak": 1.2133333333333334,
+        "reached": 2,
+        "wall_s": 2749.8
+      },
+      {
+        "seed": 2,
+        "held": 2,
+        "end": 1.0733333333333333,
+        "peak": 1.28,
+        "reached": 5,
+        "wall_s": 2576.4
+      },
+      {
+        "seed": 3,
+        "held": 3,
+        "end": 1.0666666666666667,
+        "peak": 1.31,
+        "reached": 3,
+        "wall_s": 2503.1
+      }
+    ],
+    "sha256": {
+      "one-sample.sample0.json": "e54f04eaa78a59f09760bf2fd893ea008c87ac80fac319f0b9d924b290f39d27",
+      "one-sample.sample2.json": "efe25bf2fe7affa6aa622d973dbb6bdca023d094155fef9ad08fbe02a10b25af",
+      "one-sample.sample3.json": "adabe22fe1d4c3c3082b1eefaf68bf566c252e5dc01475f842d033db0e666aa9"
+    }
+  },
+  "planner": {
+    "n": 900,
+    "peak": 1.4088888888888889,
+    "scene_ci": [
+      1.348888888888889,
+      1.47
+    ],
+    "end": 1.1577777777777778,
+    "held": 0.021111111111111112,
+    "steps": 1790.1966666666667,
+    "peak_by_seed": [
+      1.44,
+      1.4133333333333333,
+      1.3733333333333333
+    ],
+    "peak_sum": 1268,
+    "peak_histogram": [
+      133,
+      394,
+      267,
+      84,
+      22
+    ],
+    "end_histogram": [
+      182,
+      468,
+      195,
+      36,
+      19
+    ],
+    "held_count": 19,
+    "reached_not_held": 3,
+    "fallen_by_end": 181,
+    "mean_rounded_agent_s": 513.8212222222222,
+    "seconds": 11683.900000000001,
+    "disagreements": 259,
+    "different_end": 251,
+    "by_seed": [
+      {
+        "seed": 0,
+        "held": 8,
+        "end": 1.1933333333333334,
+        "peak": 1.44,
+        "reached": 8,
+        "wall_s": 5612.6
+      },
+      {
+        "seed": 2,
+        "held": 5,
+        "end": 1.13,
+        "peak": 1.4133333333333333,
+        "reached": 8,
+        "wall_s": 3637.5
+      },
+      {
+        "seed": 3,
+        "held": 6,
+        "end": 1.15,
+        "peak": 1.3733333333333333,
+        "reached": 6,
+        "wall_s": 2433.8
+      }
+    ],
+    "sha256": {
+      "goal-candidates16-tau0.25.sample0.json": "3f1ef0729a1c3d28717f9658c45e39c872256a4e8f879ad4b0e96035ac81df68",
+      "goal-candidates16-tau0.25.sample2.json": "36d2aaaa75f728d2893374b71ac8cb98beb00fde7e5bb035f20a3479ba6b8bcb",
+      "goal-candidates16-tau0.25.sample3.json": "3e93a0dea369ac1fb80891a688c64615e91445bb82476b452f2ad87573cfc866"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "standard": {
+    "calibration": "camera.npz",
+    "joint": true,
+    "delta": [
+      0,
+      0,
+      16
+    ]
+  },
+  "compact": {
+    "calibration": "camera.npz",
+    "joint": true,
+    "delta": [
+      0,
+      0,
+      16
+    ],
+    "short_profile": 55,
+    "grip": {
+      "60x55": 0.17
+    }
+  },
+  "low": {
+    "calibration": "camera.npz",
+    "joint": true,
+    "delta": [
+      0,
+      0,
+      12
+    ],
+    "short_profile": 55,
+    "grip": {
+      "60x55": 0.17
+    }
+  },
+  "lift": {
+    "calibration": "camera.npz",
+    "joint": true,
+    "delta": [
+      0,
+      0,
+      16
+    ],
+    "short_profile": 55,
+    "grip": {
+      "60x55": 0.17
+    },
+    "offsets": {
+      "50x85": [
+        0,
+        0,
+        5
+      ],
+      "55x85": [
+        0,
+        0,
+        6
+      ],
+      "60x85": [
+        10,
+        -5,
+        8
+      ]
+    }
+  }
+}

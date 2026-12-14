@@ -1,0 +1,3362 @@
+[
+  {
+    "scene": 412300,
+    "name": "adjacent",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -486.87,
+      -84.33
+    ],
+    "radius": 494.11
+  },
+  {
+    "scene": 412300,
+    "name": "deeper",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.51,
+      9.25
+    ],
+    "radius": 11.31
+  },
+  {
+    "scene": 412300,
+    "name": "deepest",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -536.26,
+      -147.06
+    ],
+    "radius": 556.06
+  },
+  {
+    "scene": 412300,
+    "name": "default",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -4.14,
+      13.3
+    ],
+    "radius": 13.93
+  },
+  {
+    "scene": 412300,
+    "name": "firm",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.92,
+      13.37
+    ],
+    "radius": 15.05
+  },
+  {
+    "scene": 412300,
+    "name": "mild",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -440.31,
+      -118.52
+    ],
+    "radius": 455.98
+  },
+  {
+    "scene": 412300,
+    "name": "small",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.27,
+      3.69
+    ],
+    "radius": 3.7
+  },
+  {
+    "scene": 412302,
+    "name": "adjacent",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -507.58,
+      -155.99
+    ],
+    "radius": 531.01
+  },
+  {
+    "scene": 412302,
+    "name": "deeper",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -543.45,
+      -161.33
+    ],
+    "radius": 566.89
+  },
+  {
+    "scene": 412302,
+    "name": "deepest",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -524.46,
+      -150.48
+    ],
+    "radius": 545.62
+  },
+  {
+    "scene": 412302,
+    "name": "default",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -4.53,
+      10.65
+    ],
+    "radius": 11.57
+  },
+  {
+    "scene": 412302,
+    "name": "firm",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.76,
+      9.94
+    ],
+    "radius": 12.61
+  },
+  {
+    "scene": 412302,
+    "name": "mild",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -523.89,
+      -161.84
+    ],
+    "radius": 548.32
+  },
+  {
+    "scene": 412302,
+    "name": "small",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      1.36,
+      2.56
+    ],
+    "radius": 2.9
+  },
+  {
+    "scene": 412303,
+    "name": "adjacent",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -322.3,
+      -144.93
+    ],
+    "radius": 353.39
+  },
+  {
+    "scene": 412303,
+    "name": "deeper",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.54,
+      7.41
+    ],
+    "radius": 9.88
+  },
+  {
+    "scene": 412303,
+    "name": "deepest",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.51,
+      6.26
+    ],
+    "radius": 9.78
+  },
+  {
+    "scene": 412303,
+    "name": "default",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -5.47,
+      10.66
+    ],
+    "radius": 11.98
+  },
+  {
+    "scene": 412303,
+    "name": "firm",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -8.21,
+      10.39
+    ],
+    "radius": 13.25
+  },
+  {
+    "scene": 412303,
+    "name": "mild",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -331.09,
+      -156.06
+    ],
+    "radius": 366.03
+  },
+  {
+    "scene": 412303,
+    "name": "small",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      1.04,
+      0.77
+    ],
+    "radius": 1.3
+  },
+  {
+    "scene": 412304,
+    "name": "adjacent",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -226.05,
+      -60.75
+    ],
+    "radius": 234.07
+  },
+  {
+    "scene": 412304,
+    "name": "deeper",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.66,
+      -2.45
+    ],
+    "radius": 2.53
+  },
+  {
+    "scene": 412304,
+    "name": "deepest",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -34.04,
+      -12.4
+    ],
+    "radius": 36.23
+  },
+  {
+    "scene": 412304,
+    "name": "default",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -30.17,
+      -9.96
+    ],
+    "radius": 31.78
+  },
+  {
+    "scene": 412304,
+    "name": "firm",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -42.84,
+      -14.14
+    ],
+    "radius": 45.12
+  },
+  {
+    "scene": 412304,
+    "name": "mild",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -407.95,
+      -135.47
+    ],
+    "radius": 429.86
+  },
+  {
+    "scene": 412304,
+    "name": "small",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      2.8,
+      0.64
+    ],
+    "radius": 2.88
+  },
+  {
+    "scene": 412308,
+    "name": "adjacent",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -232.4,
+      63.72
+    ],
+    "radius": 240.97
+  },
+  {
+    "scene": 412308,
+    "name": "deeper",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -8.75,
+      5.24
+    ],
+    "radius": 10.2
+  },
+  {
+    "scene": 412308,
+    "name": "deepest",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -12.4,
+      3.11
+    ],
+    "radius": 12.78
+  },
+  {
+    "scene": 412308,
+    "name": "default",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -5.98,
+      6.9
+    ],
+    "radius": 9.13
+  },
+  {
+    "scene": 412308,
+    "name": "firm",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -5.5,
+      9.06
+    ],
+    "radius": 10.6
+  },
+  {
+    "scene": 412308,
+    "name": "mild",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -84.98,
+      46.02
+    ],
+    "radius": 96.64
+  },
+  {
+    "scene": 412308,
+    "name": "small",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      2.45,
+      0.13
+    ],
+    "radius": 2.46
+  },
+  {
+    "scene": 412310,
+    "name": "adjacent",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -221.46,
+      -63.76
+    ],
+    "radius": 230.46
+  },
+  {
+    "scene": 412310,
+    "name": "deeper",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -16.06,
+      -3.44
+    ],
+    "radius": 16.43
+  },
+  {
+    "scene": 412310,
+    "name": "deepest",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      2.7,
+      1.07
+    ],
+    "radius": 2.9
+  },
+  {
+    "scene": 412310,
+    "name": "default",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.91,
+      9.79
+    ],
+    "radius": 9.84
+  },
+  {
+    "scene": 412310,
+    "name": "firm",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -33.58,
+      -8.36
+    ],
+    "radius": 34.6
+  },
+  {
+    "scene": 412310,
+    "name": "mild",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -421.37,
+      -72.67
+    ],
+    "radius": 427.59
+  },
+  {
+    "scene": 412310,
+    "name": "small",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      2.15,
+      1.82
+    ],
+    "radius": 2.82
+  },
+  {
+    "scene": 412311,
+    "name": "adjacent",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -495.42,
+      -151.92
+    ],
+    "radius": 518.19
+  },
+  {
+    "scene": 412311,
+    "name": "deeper",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.34,
+      6.84
+    ],
+    "radius": 10.04
+  },
+  {
+    "scene": 412311,
+    "name": "deepest",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -533.9,
+      -151.78
+    ],
+    "radius": 555.06
+  },
+  {
+    "scene": 412311,
+    "name": "default",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -5.06,
+      10.35
+    ],
+    "radius": 11.52
+  },
+  {
+    "scene": 412311,
+    "name": "firm",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -8.41,
+      10.38
+    ],
+    "radius": 13.36
+  },
+  {
+    "scene": 412311,
+    "name": "mild",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -520.61,
+      -159.27
+    ],
+    "radius": 544.43
+  },
+  {
+    "scene": 412311,
+    "name": "small",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.83,
+      1.51
+    ],
+    "radius": 1.73
+  },
+  {
+    "scene": 412312,
+    "name": "adjacent",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -325.27,
+      156.87
+    ],
+    "radius": 361.12
+  },
+  {
+    "scene": 412312,
+    "name": "deeper",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.34,
+      6.76
+    ],
+    "radius": 9.27
+  },
+  {
+    "scene": 412312,
+    "name": "deepest",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -353.76,
+      159.23
+    ],
+    "radius": 387.94
+  },
+  {
+    "scene": 412312,
+    "name": "default",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.98,
+      7.45
+    ],
+    "radius": 10.21
+  },
+  {
+    "scene": 412312,
+    "name": "firm",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.93,
+      9.65
+    ],
+    "radius": 12.49
+  },
+  {
+    "scene": 412312,
+    "name": "mild",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -344.97,
+      142.82
+    ],
+    "radius": 373.37
+  },
+  {
+    "scene": 412312,
+    "name": "small",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      1.48,
+      0.68
+    ],
+    "radius": 1.62
+  },
+  {
+    "scene": 412316,
+    "name": "adjacent",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -230.77,
+      -62.08
+    ],
+    "radius": 238.97
+  },
+  {
+    "scene": 412316,
+    "name": "deeper",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -12.87,
+      -3.97
+    ],
+    "radius": 13.47
+  },
+  {
+    "scene": 412316,
+    "name": "deepest",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -3.25,
+      -1.98
+    ],
+    "radius": 3.81
+  },
+  {
+    "scene": 412316,
+    "name": "default",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -9.16,
+      4.32
+    ],
+    "radius": 10.13
+  },
+  {
+    "scene": 412316,
+    "name": "firm",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -32.14,
+      -8.28
+    ],
+    "radius": 33.19
+  },
+  {
+    "scene": 412316,
+    "name": "mild",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -384.28,
+      -74.1
+    ],
+    "radius": 391.36
+  },
+  {
+    "scene": 412316,
+    "name": "small",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      2.48,
+      0.76
+    ],
+    "radius": 2.59
+  },
+  {
+    "scene": 412317,
+    "name": "adjacent",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -336.31,
+      146.7
+    ],
+    "radius": 366.91
+  },
+  {
+    "scene": 412317,
+    "name": "deeper",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.29,
+      7.12
+    ],
+    "radius": 10.19
+  },
+  {
+    "scene": 412317,
+    "name": "deepest",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -14.14,
+      -1.11
+    ],
+    "radius": 14.18
+  },
+  {
+    "scene": 412317,
+    "name": "default",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.57,
+      8.17
+    ],
+    "radius": 11.14
+  },
+  {
+    "scene": 412317,
+    "name": "firm",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -9.11,
+      10.42
+    ],
+    "radius": 13.84
+  },
+  {
+    "scene": 412317,
+    "name": "mild",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -347.31,
+      136.45
+    ],
+    "radius": 373.15
+  },
+  {
+    "scene": 412317,
+    "name": "small",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.79,
+      1.26
+    ],
+    "radius": 1.48
+  },
+  {
+    "scene": 412318,
+    "name": "adjacent",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -198.5,
+      -84.53
+    ],
+    "radius": 215.75
+  },
+  {
+    "scene": 412318,
+    "name": "deeper",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.39,
+      8.08
+    ],
+    "radius": 10.3
+  },
+  {
+    "scene": 412318,
+    "name": "deepest",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -36.19,
+      -16.44
+    ],
+    "radius": 39.75
+  },
+  {
+    "scene": 412318,
+    "name": "default",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -3.41,
+      13.12
+    ],
+    "radius": 13.55
+  },
+  {
+    "scene": 412318,
+    "name": "firm",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.73,
+      12.84
+    ],
+    "radius": 14.5
+  },
+  {
+    "scene": 412318,
+    "name": "mild",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -336.97,
+      -146.24
+    ],
+    "radius": 367.34
+  },
+  {
+    "scene": 412318,
+    "name": "small",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      1.06,
+      3.31
+    ],
+    "radius": 3.48
+  },
+  {
+    "scene": 412320,
+    "name": "adjacent",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -238.59,
+      78.12
+    ],
+    "radius": 251.05
+  },
+  {
+    "scene": 412320,
+    "name": "deeper",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -33.45,
+      -11.61
+    ],
+    "radius": 35.4
+  },
+  {
+    "scene": 412320,
+    "name": "deepest",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -35.32,
+      -13.27
+    ],
+    "radius": 37.73
+  },
+  {
+    "scene": 412320,
+    "name": "default",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      47.31,
+      19.47
+    ],
+    "radius": 51.16
+  },
+  {
+    "scene": 412320,
+    "name": "firm",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -34.3,
+      -8.56
+    ],
+    "radius": 35.35
+  },
+  {
+    "scene": 412320,
+    "name": "mild",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -97.26,
+      60.27
+    ],
+    "radius": 114.42
+  },
+  {
+    "scene": 412320,
+    "name": "small",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      3.84,
+      2.7
+    ],
+    "radius": 4.69
+  },
+  {
+    "scene": 412321,
+    "name": "adjacent",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -348.51,
+      72.61
+    ],
+    "radius": 356.0
+  },
+  {
+    "scene": 412321,
+    "name": "deeper",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -68.28,
+      58.18
+    ],
+    "radius": 89.71
+  },
+  {
+    "scene": 412321,
+    "name": "deepest",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -48.89,
+      -16.06
+    ],
+    "radius": 51.46
+  },
+  {
+    "scene": 412321,
+    "name": "default",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -3.96,
+      13.53
+    ],
+    "radius": 14.09
+  },
+  {
+    "scene": 412321,
+    "name": "firm",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.45,
+      13.33
+    ],
+    "radius": 14.81
+  },
+  {
+    "scene": 412321,
+    "name": "mild",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -387.42,
+      -20.03
+    ],
+    "radius": 387.94
+  },
+  {
+    "scene": 412321,
+    "name": "small",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.53,
+      3.82
+    ],
+    "radius": 3.86
+  },
+  {
+    "scene": 412329,
+    "name": "adjacent",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -399.52,
+      -127.32
+    ],
+    "radius": 419.31
+  },
+  {
+    "scene": 412329,
+    "name": "deeper",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -24.28,
+      -3.14
+    ],
+    "radius": 24.48
+  },
+  {
+    "scene": 412329,
+    "name": "deepest",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -37.0,
+      -15.96
+    ],
+    "radius": 40.3
+  },
+  {
+    "scene": 412329,
+    "name": "default",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -4.2,
+      14.12
+    ],
+    "radius": 14.73
+  },
+  {
+    "scene": 412329,
+    "name": "firm",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.8,
+      13.72
+    ],
+    "radius": 15.31
+  },
+  {
+    "scene": 412329,
+    "name": "mild",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -387.32,
+      -133.8
+    ],
+    "radius": 409.78
+  },
+  {
+    "scene": 412329,
+    "name": "small",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -5.38,
+      6.6
+    ],
+    "radius": 8.52
+  },
+  {
+    "scene": 412331,
+    "name": "adjacent",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -318.36,
+      152.88
+    ],
+    "radius": 353.17
+  },
+  {
+    "scene": 412331,
+    "name": "deeper",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.14,
+      6.97
+    ],
+    "radius": 9.98
+  },
+  {
+    "scene": 412331,
+    "name": "deepest",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -13.74,
+      -5.42
+    ],
+    "radius": 14.77
+  },
+  {
+    "scene": 412331,
+    "name": "default",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.46,
+      7.96
+    ],
+    "radius": 10.91
+  },
+  {
+    "scene": 412331,
+    "name": "firm",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -8.55,
+      10.09
+    ],
+    "radius": 13.23
+  },
+  {
+    "scene": 412331,
+    "name": "mild",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -343.47,
+      144.14
+    ],
+    "radius": 372.49
+  },
+  {
+    "scene": 412331,
+    "name": "small",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.88,
+      0.86
+    ],
+    "radius": 1.22
+  },
+  {
+    "scene": 412332,
+    "name": "adjacent",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -195.11,
+      -80.83
+    ],
+    "radius": 211.19
+  },
+  {
+    "scene": 412332,
+    "name": "deeper",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.41,
+      8.44
+    ],
+    "radius": 10.6
+  },
+  {
+    "scene": 412332,
+    "name": "deepest",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -36.25,
+      -15.89
+    ],
+    "radius": 39.58
+  },
+  {
+    "scene": 412332,
+    "name": "default",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -3.68,
+      13.26
+    ],
+    "radius": 13.76
+  },
+  {
+    "scene": 412332,
+    "name": "firm",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.58,
+      14.06
+    ],
+    "radius": 15.53
+  },
+  {
+    "scene": 412332,
+    "name": "mild",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -286.86,
+      -126.44
+    ],
+    "radius": 313.49
+  },
+  {
+    "scene": 412332,
+    "name": "small",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      1.14,
+      3.55
+    ],
+    "radius": 3.72
+  },
+  {
+    "scene": 412335,
+    "name": "adjacent",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -407.29,
+      13.08
+    ],
+    "radius": 407.5
+  },
+  {
+    "scene": 412335,
+    "name": "deeper",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -79.77,
+      58.43
+    ],
+    "radius": 98.88
+  },
+  {
+    "scene": 412335,
+    "name": "deepest",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -114.56,
+      -19.08
+    ],
+    "radius": 116.14
+  },
+  {
+    "scene": 412335,
+    "name": "default",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -3.9,
+      13.34
+    ],
+    "radius": 13.89
+  },
+  {
+    "scene": 412335,
+    "name": "firm",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.75,
+      13.72
+    ],
+    "radius": 15.29
+  },
+  {
+    "scene": 412335,
+    "name": "mild",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -298.48,
+      28.19
+    ],
+    "radius": 299.81
+  },
+  {
+    "scene": 412335,
+    "name": "small",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -5.55,
+      6.11
+    ],
+    "radius": 8.25
+  },
+  {
+    "scene": 412337,
+    "name": "adjacent",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -362.64,
+      -7.38
+    ],
+    "radius": 362.72
+  },
+  {
+    "scene": 412337,
+    "name": "deeper",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.27,
+      9.47
+    ],
+    "radius": 11.36
+  },
+  {
+    "scene": 412337,
+    "name": "deepest",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -36.68,
+      -15.97
+    ],
+    "radius": 40.0
+  },
+  {
+    "scene": 412337,
+    "name": "default",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -4.01,
+      13.46
+    ],
+    "radius": 14.04
+  },
+  {
+    "scene": 412337,
+    "name": "firm",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.78,
+      13.34
+    ],
+    "radius": 14.96
+  },
+  {
+    "scene": 412337,
+    "name": "mild",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -418.44,
+      -120.29
+    ],
+    "radius": 435.39
+  },
+  {
+    "scene": 412337,
+    "name": "small",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.83,
+      2.93
+    ],
+    "radius": 3.05
+  },
+  {
+    "scene": 412340,
+    "name": "adjacent",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -489.17,
+      -151.24
+    ],
+    "radius": 512.01
+  },
+  {
+    "scene": 412340,
+    "name": "deeper",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.61,
+      7.45
+    ],
+    "radius": 10.65
+  },
+  {
+    "scene": 412340,
+    "name": "deepest",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.85,
+      7.25
+    ],
+    "radius": 10.69
+  },
+  {
+    "scene": 412340,
+    "name": "default",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -4.55,
+      16.58
+    ],
+    "radius": 17.19
+  },
+  {
+    "scene": 412340,
+    "name": "firm",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -8.73,
+      10.89
+    ],
+    "radius": 13.96
+  },
+  {
+    "scene": 412340,
+    "name": "mild",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -502.31,
+      -167.96
+    ],
+    "radius": 529.65
+  },
+  {
+    "scene": 412340,
+    "name": "small",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.53,
+      3.15
+    ],
+    "radius": 3.2
+  },
+  {
+    "scene": 412343,
+    "name": "adjacent",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -182.6,
+      88.38
+    ],
+    "radius": 202.86
+  },
+  {
+    "scene": 412343,
+    "name": "deeper",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -22.81,
+      -12.27
+    ],
+    "radius": 25.9
+  },
+  {
+    "scene": 412343,
+    "name": "deepest",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -34.48,
+      -12.22
+    ],
+    "radius": 36.58
+  },
+  {
+    "scene": 412343,
+    "name": "default",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.03,
+      6.53
+    ],
+    "radius": 8.89
+  },
+  {
+    "scene": 412343,
+    "name": "firm",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -8.8,
+      4.89
+    ],
+    "radius": 10.07
+  },
+  {
+    "scene": 412343,
+    "name": "mild",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -103.71,
+      58.12
+    ],
+    "radius": 118.88
+  },
+  {
+    "scene": 412343,
+    "name": "small",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      2.32,
+      0.15
+    ],
+    "radius": 2.32
+  },
+  {
+    "scene": 412344,
+    "name": "adjacent",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -185.61,
+      90.36
+    ],
+    "radius": 206.43
+  },
+  {
+    "scene": 412344,
+    "name": "deeper",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -35.63,
+      -16.91
+    ],
+    "radius": 39.44
+  },
+  {
+    "scene": 412344,
+    "name": "deepest",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -36.38,
+      -17.84
+    ],
+    "radius": 40.52
+  },
+  {
+    "scene": 412344,
+    "name": "default",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -3.78,
+      12.49
+    ],
+    "radius": 13.05
+  },
+  {
+    "scene": 412344,
+    "name": "firm",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.64,
+      13.28
+    ],
+    "radius": 14.85
+  },
+  {
+    "scene": 412344,
+    "name": "mild",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -161.29,
+      85.86
+    ],
+    "radius": 182.72
+  },
+  {
+    "scene": 412344,
+    "name": "small",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      1.09,
+      2.91
+    ],
+    "radius": 3.1
+  },
+  {
+    "scene": 412345,
+    "name": "adjacent",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -172.13,
+      106.04
+    ],
+    "radius": 202.17
+  },
+  {
+    "scene": 412345,
+    "name": "deeper",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.56,
+      9.26
+    ],
+    "radius": 11.35
+  },
+  {
+    "scene": 412345,
+    "name": "deepest",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -286.97,
+      138.51
+    ],
+    "radius": 318.65
+  },
+  {
+    "scene": 412345,
+    "name": "default",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -4.02,
+      13.58
+    ],
+    "radius": 14.17
+  },
+  {
+    "scene": 412345,
+    "name": "firm",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.94,
+      13.8
+    ],
+    "radius": 15.45
+  },
+  {
+    "scene": 412345,
+    "name": "mild",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -196.12,
+      91.96
+    ],
+    "radius": 216.61
+  },
+  {
+    "scene": 412345,
+    "name": "small",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.93,
+      1.88
+    ],
+    "radius": 2.1
+  },
+  {
+    "scene": 412347,
+    "name": "adjacent",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -155.34,
+      76.61
+    ],
+    "radius": 173.2
+  },
+  {
+    "scene": 412347,
+    "name": "deeper",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.9,
+      8.39
+    ],
+    "radius": 10.86
+  },
+  {
+    "scene": 412347,
+    "name": "deepest",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -37.45,
+      -17.83
+    ],
+    "radius": 41.48
+  },
+  {
+    "scene": 412347,
+    "name": "default",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -3.76,
+      9.79
+    ],
+    "radius": 10.49
+  },
+  {
+    "scene": 412347,
+    "name": "firm",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.95,
+      13.12
+    ],
+    "radius": 14.84
+  },
+  {
+    "scene": 412347,
+    "name": "mild",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -148.21,
+      74.34
+    ],
+    "radius": 165.81
+  },
+  {
+    "scene": 412347,
+    "name": "small",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.85,
+      2.24
+    ],
+    "radius": 2.4
+  },
+  {
+    "scene": 412350,
+    "name": "adjacent",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -485.14,
+      -83.11
+    ],
+    "radius": 492.21
+  },
+  {
+    "scene": 412350,
+    "name": "deeper",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.6,
+      8.59
+    ],
+    "radius": 10.84
+  },
+  {
+    "scene": 412350,
+    "name": "deepest",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -36.78,
+      -16.14
+    ],
+    "radius": 40.16
+  },
+  {
+    "scene": 412350,
+    "name": "default",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -3.78,
+      11.71
+    ],
+    "radius": 12.3
+  },
+  {
+    "scene": 412350,
+    "name": "firm",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.74,
+      13.13
+    ],
+    "radius": 14.76
+  },
+  {
+    "scene": 412350,
+    "name": "mild",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -497.89,
+      -150.54
+    ],
+    "radius": 520.15
+  },
+  {
+    "scene": 412350,
+    "name": "small",
+    "actual": "blue",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.67,
+      2.66
+    ],
+    "radius": 2.74
+  },
+  {
+    "scene": 412351,
+    "name": "adjacent",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -497.29,
+      147.74
+    ],
+    "radius": 518.77
+  },
+  {
+    "scene": 412351,
+    "name": "deeper",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.18,
+      7.0
+    ],
+    "radius": 10.03
+  },
+  {
+    "scene": 412351,
+    "name": "deepest",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -522.93,
+      158.75
+    ],
+    "radius": 546.5
+  },
+  {
+    "scene": 412351,
+    "name": "default",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.55,
+      7.63
+    ],
+    "radius": 10.73
+  },
+  {
+    "scene": 412351,
+    "name": "firm",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -8.15,
+      11.02
+    ],
+    "radius": 13.71
+  },
+  {
+    "scene": 412351,
+    "name": "mild",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -508.41,
+      135.78
+    ],
+    "radius": 526.23
+  },
+  {
+    "scene": 412351,
+    "name": "small",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.61,
+      2.54
+    ],
+    "radius": 2.61
+  },
+  {
+    "scene": 412352,
+    "name": "adjacent",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -326.17,
+      146.73
+    ],
+    "radius": 357.66
+  },
+  {
+    "scene": 412352,
+    "name": "deeper",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.6,
+      7.01
+    ],
+    "radius": 10.34
+  },
+  {
+    "scene": 412352,
+    "name": "deepest",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -362.21,
+      151.59
+    ],
+    "radius": 392.66
+  },
+  {
+    "scene": 412352,
+    "name": "default",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.81,
+      8.25
+    ],
+    "radius": 11.37
+  },
+  {
+    "scene": 412352,
+    "name": "firm",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -8.64,
+      10.82
+    ],
+    "radius": 13.85
+  },
+  {
+    "scene": 412352,
+    "name": "mild",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -338.07,
+      136.56
+    ],
+    "radius": 364.61
+  },
+  {
+    "scene": 412352,
+    "name": "small",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.55,
+      1.2
+    ],
+    "radius": 1.32
+  },
+  {
+    "scene": 412353,
+    "name": "adjacent",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -128.65,
+      -31.82
+    ],
+    "radius": 132.53
+  },
+  {
+    "scene": 412353,
+    "name": "deeper",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -32.5,
+      -11.33
+    ],
+    "radius": 34.42
+  },
+  {
+    "scene": 412353,
+    "name": "deepest",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -34.01,
+      -12.51
+    ],
+    "radius": 36.23
+  },
+  {
+    "scene": 412353,
+    "name": "default",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -5.77,
+      5.35
+    ],
+    "radius": 7.86
+  },
+  {
+    "scene": 412353,
+    "name": "firm",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -29.93,
+      -7.7
+    ],
+    "radius": 30.91
+  },
+  {
+    "scene": 412353,
+    "name": "mild",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -237.48,
+      -107.21
+    ],
+    "radius": 260.56
+  },
+  {
+    "scene": 412353,
+    "name": "small",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      3.31,
+      0.25
+    ],
+    "radius": 3.32
+  },
+  {
+    "scene": 412354,
+    "name": "adjacent",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -224.69,
+      -58.43
+    ],
+    "radius": 232.16
+  },
+  {
+    "scene": 412354,
+    "name": "deeper",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -35.05,
+      -11.75
+    ],
+    "radius": 36.97
+  },
+  {
+    "scene": 412354,
+    "name": "deepest",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      3.89,
+      1.57
+    ],
+    "radius": 4.2
+  },
+  {
+    "scene": 412354,
+    "name": "default",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      3.36,
+      9.78
+    ],
+    "radius": 10.34
+  },
+  {
+    "scene": 412354,
+    "name": "firm",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -12.49,
+      1.59
+    ],
+    "radius": 12.59
+  },
+  {
+    "scene": 412354,
+    "name": "mild",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -430.1,
+      -144.92
+    ],
+    "radius": 453.85
+  },
+  {
+    "scene": 412354,
+    "name": "small",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      2.39,
+      0.6
+    ],
+    "radius": 2.46
+  },
+  {
+    "scene": 412357,
+    "name": "adjacent",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -71.8,
+      -11.66
+    ],
+    "radius": 72.74
+  },
+  {
+    "scene": 412357,
+    "name": "deeper",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -33.37,
+      -11.52
+    ],
+    "radius": 35.3
+  },
+  {
+    "scene": 412357,
+    "name": "deepest",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -34.96,
+      -13.19
+    ],
+    "radius": 37.36
+  },
+  {
+    "scene": 412357,
+    "name": "default",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -6.35,
+      5.24
+    ],
+    "radius": 8.24
+  },
+  {
+    "scene": 412357,
+    "name": "firm",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -30.48,
+      -7.68
+    ],
+    "radius": 31.44
+  },
+  {
+    "scene": 412357,
+    "name": "mild",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -236.91,
+      -99.09
+    ],
+    "radius": 256.8
+  },
+  {
+    "scene": 412357,
+    "name": "small",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      2.72,
+      0.19
+    ],
+    "radius": 2.73
+  },
+  {
+    "scene": 412358,
+    "name": "adjacent",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -491.36,
+      149.2
+    ],
+    "radius": 513.51
+  },
+  {
+    "scene": 412358,
+    "name": "deeper",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -10.95,
+      6.73
+    ],
+    "radius": 12.86
+  },
+  {
+    "scene": 412358,
+    "name": "deepest",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -523.41,
+      149.29
+    ],
+    "radius": 544.29
+  },
+  {
+    "scene": 412358,
+    "name": "default",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.55,
+      7.87
+    ],
+    "radius": 10.9
+  },
+  {
+    "scene": 412358,
+    "name": "firm",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -8.19,
+      10.96
+    ],
+    "radius": 13.68
+  },
+  {
+    "scene": 412358,
+    "name": "mild",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -495.56,
+      137.1
+    ],
+    "radius": 514.18
+  },
+  {
+    "scene": 412358,
+    "name": "small",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.8,
+      2.42
+    ],
+    "radius": 2.55
+  },
+  {
+    "scene": 412359,
+    "name": "adjacent",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -222.31,
+      -60.94
+    ],
+    "radius": 230.51
+  },
+  {
+    "scene": 412359,
+    "name": "deeper",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      2.68,
+      -1.0
+    ],
+    "radius": 2.86
+  },
+  {
+    "scene": 412359,
+    "name": "deepest",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -34.14,
+      -11.98
+    ],
+    "radius": 36.18
+  },
+  {
+    "scene": 412359,
+    "name": "default",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -2.65,
+      -2.15
+    ],
+    "radius": 3.41
+  },
+  {
+    "scene": 412359,
+    "name": "firm",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -37.8,
+      -9.31
+    ],
+    "radius": 38.93
+  },
+  {
+    "scene": 412359,
+    "name": "mild",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -415.89,
+      -146.31
+    ],
+    "radius": 440.87
+  },
+  {
+    "scene": 412359,
+    "name": "small",
+    "actual": "orange",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      2.59,
+      0.91
+    ],
+    "radius": 2.74
+  },
+  {
+    "scene": 412360,
+    "name": "adjacent",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -501.05,
+      -153.65
+    ],
+    "radius": 524.08
+  },
+  {
+    "scene": 412360,
+    "name": "deeper",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -7.44,
+      6.89
+    ],
+    "radius": 10.13
+  },
+  {
+    "scene": 412360,
+    "name": "deepest",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -533.6,
+      -161.42
+    ],
+    "radius": 557.48
+  },
+  {
+    "scene": 412360,
+    "name": "default",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -1.51,
+      9.9
+    ],
+    "radius": 10.02
+  },
+  {
+    "scene": 412360,
+    "name": "firm",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      -8.55,
+      10.27
+    ],
+    "radius": 13.37
+  },
+  {
+    "scene": 412360,
+    "name": "mild",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 0,
+    "error": [
+      -522.14,
+      -160.27
+    ],
+    "radius": 546.19
+  },
+  {
+    "scene": 412360,
+    "name": "small",
+    "actual": "purple",
+    "profile": [
+      60.0,
+      55.0
+    ],
+    "after": 1,
+    "error": [
+      0.66,
+      1.96
+    ],
+    "radius": 2.07
+  }
+]

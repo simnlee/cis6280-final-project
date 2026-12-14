@@ -1,0 +1,42 @@
+{
+  "aligned": {
+    "boxes": 1024,
+    "correct_width": 1016,
+    "correct_height": 1024,
+    "all_sizes": 249,
+    "xy_mm_p50_p90": [
+      0.3240699119304321,
+      0.7053955857273521
+    ]
+  },
+  "horizontal": {
+    "boxes": 2048,
+    "correct_width": 1442,
+    "correct_height": 2048,
+    "all_sizes": 160,
+    "xy_mm_p50_p90": [
+      6.161758081166303,
+      7.605709796494493
+    ]
+  },
+  "vertical": {
+    "boxes": 2048,
+    "correct_width": 1303,
+    "correct_height": 2035,
+    "all_sizes": 117,
+    "xy_mm_p50_p90": [
+      4.610761454434488,
+      8.14250421407394
+    ]
+  },
+  "all_shifts": {
+    "boxes": 4096,
+    "correct_width": 2745,
+    "correct_height": 4083,
+    "all_sizes": 277,
+    "xy_mm_p50_p90": [
+      5.78039489198299,
+      7.776192613931623
+    ]
+  }
+}

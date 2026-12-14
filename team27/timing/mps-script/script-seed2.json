@@ -1,0 +1,108 @@
+{
+ "code": "9540172640099ac764e3eeca52d09265dbb018fb",
+ "kind": "df",
+ "policy": "../bench27/camera.npz",
+ "world_model": null,
+ "config": {
+  "joint": true,
+  "delta": [
+   0,
+   0,
+   16
+  ],
+  "short_profile": 55,
+  "grip": {
+   "60x55": 0.17
+  }
+ },
+ "split": "val",
+ "goals": null,
+ "sample_seed": 2,
+ "seeds": [
+  100035,
+  100057
+ ],
+ "task": {
+  "target_count": 4,
+  "horizon": 1795,
+  "terminate_on_ground": false
+ },
+ "summary": {
+  "episodes": 3,
+  "success": 1.0,
+  "reached": {
+   "placed>=1": 1.0,
+   "placed>=2": 1.0,
+   "placed>=3": 1.0,
+   "placed>=4": 1.0
+  },
+  "max_placed_hist": {
+   "4": 3
+  },
+  "grasped": 1.0,
+  "lifted": 1.0,
+  "mean_steps_success": 1318.3333333333333,
+  "ground_fall_episodes": 0.0,
+  "mean_max_placed": 4.0
+ },
+ "wall_s": 22.8,
+ "episodes": [
+  {
+   "scene_seed": 100035,
+   "success": true,
+   "steps": 1312,
+   "max_placed": 4,
+   "final_count": 4,
+   "first_placement_step": 241,
+   "ground_falls": 0,
+   "grasp_steps": 817,
+   "lifted_steps": 642,
+   "stage_steps": [
+    241,
+    579,
+    905,
+    1303
+   ],
+   "agent_s": 0.0,
+   "seconds": 7.4
+  },
+  {
+   "scene_seed": 100038,
+   "success": true,
+   "steps": 1313,
+   "max_placed": 4,
+   "final_count": 4,
+   "first_placement_step": 293,
+   "ground_falls": 0,
+   "grasp_steps": 799,
+   "lifted_steps": 642,
+   "stage_steps": [
+    293,
+    581,
+    908,
+    1304
+   ],
+   "agent_s": 0.0,
+   "seconds": 7.5
+  },
+  {
+   "scene_seed": 100057,
+   "success": true,
+   "steps": 1330,
+   "max_placed": 4,
+   "final_count": 4,
+   "first_placement_step": 308,
+   "ground_falls": 0,
+   "grasp_steps": 801,
+   "lifted_steps": 638,
+   "stage_steps": [
+    308,
+    643,
+    962,
+    1321
+   ],
+   "agent_s": 0.0,
+   "seconds": 7.7
+  }
+ ]
+}

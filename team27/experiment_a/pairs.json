@@ -1,0 +1,514 @@
+[
+  {
+    "train_scene": 400400,
+    "decision_step": 1320,
+    "options": [
+      {
+        "peak": 3,
+        "last": 1,
+        "held": false
+      },
+      {
+        "peak": 3,
+        "last": 1,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400401,
+    "decision_step": 1325,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 2,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400402,
+    "decision_step": 1305,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      }
+    ]
+  },
+  {
+    "train_scene": 400404,
+    "decision_step": 1305,
+    "options": [
+      {
+        "peak": 3,
+        "last": 3,
+        "held": false
+      },
+      {
+        "peak": 3,
+        "last": 3,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400405,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 3,
+        "last": 3,
+        "held": false
+      },
+      {
+        "peak": 3,
+        "last": 3,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400406,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      }
+    ]
+  },
+  {
+    "train_scene": 400410,
+    "decision_step": 1335,
+    "options": [
+      {
+        "peak": 4,
+        "last": 2,
+        "held": false
+      },
+      {
+        "peak": 4,
+        "last": 2,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400411,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 1,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400412,
+    "decision_step": 1340,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      }
+    ]
+  },
+  {
+    "train_scene": 400413,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      }
+    ]
+  },
+  {
+    "train_scene": 400415,
+    "decision_step": 1305,
+    "options": [
+      {
+        "peak": 3,
+        "last": 2,
+        "held": false
+      },
+      {
+        "peak": 3,
+        "last": 2,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400417,
+    "decision_step": 1305,
+    "options": [
+      {
+        "peak": 4,
+        "last": 2,
+        "held": false
+      },
+      {
+        "peak": 4,
+        "last": 1,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400419,
+    "decision_step": 1345,
+    "options": [
+      {
+        "peak": 2,
+        "last": 1,
+        "held": false
+      },
+      {
+        "peak": 2,
+        "last": 1,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400420,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 4,
+        "last": 3,
+        "held": false
+      },
+      {
+        "peak": 4,
+        "last": 1,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400421,
+    "decision_step": 1305,
+    "options": [
+      {
+        "peak": 4,
+        "last": 3,
+        "held": false
+      },
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      }
+    ]
+  },
+  {
+    "train_scene": 400422,
+    "decision_step": 1315,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      }
+    ]
+  },
+  {
+    "train_scene": 400423,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 1,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400424,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      }
+    ]
+  },
+  {
+    "train_scene": 400425,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      }
+    ]
+  },
+  {
+    "train_scene": 400427,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      }
+    ]
+  },
+  {
+    "train_scene": 400428,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 1,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400430,
+    "decision_step": 1335,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      }
+    ]
+  },
+  {
+    "train_scene": 400431,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 3,
+        "last": 1,
+        "held": false
+      },
+      {
+        "peak": 3,
+        "last": 0,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400432,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 4,
+        "last": 1,
+        "held": false
+      },
+      {
+        "peak": 3,
+        "last": 1,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400433,
+    "decision_step": 1335,
+    "options": [
+      {
+        "peak": 4,
+        "last": 2,
+        "held": false
+      },
+      {
+        "peak": 4,
+        "last": 1,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400434,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 2,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400435,
+    "decision_step": 1340,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      }
+    ]
+  },
+  {
+    "train_scene": 400436,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 4,
+        "last": 1,
+        "held": false
+      },
+      {
+        "peak": 4,
+        "last": 1,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400439,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      }
+    ]
+  },
+  {
+    "train_scene": 400440,
+    "decision_step": 1310,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      }
+    ]
+  },
+  {
+    "train_scene": 400441,
+    "decision_step": 1320,
+    "options": [
+      {
+        "peak": 4,
+        "last": 1,
+        "held": false
+      },
+      {
+        "peak": 4,
+        "last": 1,
+        "held": false
+      }
+    ]
+  },
+  {
+    "train_scene": 400442,
+    "decision_step": 1320,
+    "options": [
+      {
+        "peak": 4,
+        "last": 4,
+        "held": true
+      },
+      {
+        "peak": 4,
+        "last": 1,
+        "held": false
+      }
+    ]
+  }
+]
