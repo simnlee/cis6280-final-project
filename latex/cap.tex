@@ -1,0 +1,510 @@
+% CIS 6280 final project report, Training track: Code as Policies.
+% Overleaf: compiler pdfLaTeX, main document cap.tex, bibliography cap_references.bib (BibTeX, natbib).
+% Figures are in figures/ (made by cap-experiments/make_figures.py).
+% Everything marked \todo{...} (red) is still open; \todo prints nothing once \todotrue is changed to \todofalse.
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\setlength{\emergencystretch}{2em}
+\newif\iftodo \todotrue
+\newcommand{\todo}[1]{\iftodo{\color{red}[TODO: #1]}\fi}
+\newcommand{\norm}[1]{\lVert #1 \rVert}
+
+\title{Code as Policies for Four-Box Stacking:\\A Program Fitted from Teacher Demonstrations}
+\author{\todo{author names} \\ CIS 6280, Training track}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We replace the course's diffusion policy with a program in the style of Code as Policies~\citep{liang2023cap}.
+High-level policy code calls perception and control functions, and the numbers inside those functions are fitted
+from 1,000 demonstrations of the course's scripted teacher on training scenes. At test time the program looks only at
+the first pair of camera images, estimates where each box is, whether it is short or tall and how to grasp it, and
+then executes a fixed pick-and-place sequence. On the 300 validation scenes with seeds 0, 2 and 3 it reaches
+\textbf{3.93 mean boxes} (95\% CI 3.89--3.97) and holds all four boxes on 287 of 300 scenes, compared with 1.27 and 1.41
+for the course baselines, while spending about 0.02\,s of agent time per episode. Ranking small changes to the release
+motion with the provided world model left mean boxes unchanged ($-0.007$, 95\% interval $-0.03$ to $+0.02$). On held-out training scenes, the
+perceived box positions are essential, while more than 100 demonstrations and the two fitted motion corrections made
+no detectable difference. Each of the 13 remaining failures starts at one placement, most often the second or third, and 11 of
+the 13 involve the widest (60\,mm) box.
+\end{abstract}
+
+% ---------------------------------------------------------------------------------------------------------------
+\section{Problem and hypothesis}\label{sec:problem}
+
+\paragraph{Task.} A simulated 22-joint hand on a 3-DoF wrist must stack four boxes on a goal square. Every 5 control
+steps the agent receives one $128\times256$ RGB image (front and side views of $128\times128$ side by side) and returns
+the next 5 actions, each a 25-D vector of normalized increments for the wrist position and the 22 joint targets.
+An episode lasts at most 1,795 controls. The metric is mean boxes: the largest connected stack in the goal zone at any
+time in the episode, averaged over episodes and over sample seeds 0, 2 and 3. An episode counts as a success when four
+boxes stay stacked with no hand contact for 10 consecutive controls. The course baselines reach 1.27 mean boxes (the
+diffusion-forcing policy~\citep{chen2024diffusionforcing} alone) and 1.41 (the policy with world-model planning
+toward subgoal images).
+
+\paragraph{Observation.} The scenes vary little. The generator always puts the four boxes at the same four slots, each
+moved by at most 6\,mm, with two boxes 55\,mm tall and two 85\,mm tall, footprints of 50, 55 and 60\,mm plus one
+repeat, and one of three colors. The goal and both cameras never move. One image at the start of the episode therefore
+holds nearly everything the agent needs to know. The difficult part is to grasp, carry and release each box precisely
+enough that the stack stays up.
+
+\paragraph{Hypotheses.}
+\begin{enumerate}[nosep,label=H\arabic*.]
+\item A program written in the style of Code as Policies, whose perception and motion parameters are fitted from a
+      modest number of teacher demonstrations, will stack far more boxes than the course policy, with or without the
+      planner, while looking only at the first camera pair and using almost no compute.
+\item Its performance depends on how many demonstrations it is fitted on and on each fitted motion primitive
+      (Experiment B).
+\item It is an open question whether the provided world model can improve such a program by choosing among small
+      changes to its release motion (Experiment A).
+\end{enumerate}
+
+% ---------------------------------------------------------------------------------------------------------------
+\section{Method}\label{sec:method}
+
+\subsection{Code as Policies, adapted to this task}
+In Code as Policies~\citep{liang2023cap}, a language model writes policy code from a natural-language instruction and a
+few example programs. The policy code calls perception functions (for example, ``get the position of the red block'')
+and control primitives (for example, ``put the first object on the second''). Functions that do not exist yet are
+written recursively by the same process, which the paper calls hierarchical code generation.
+
+Our setting differs in two ways. First, the course provides no perception functions or control primitives, only raw
+images and joint increments, so the program has to implement them. Second, the program is written once, offline, and
+then frozen; no language model runs at test time. The program was written by a coding agent (OpenAI Codex) in a single
+session. The Code as Policies paper was its only reference for the method. It received the instruction
+\begin{quote}\small
+``Use the robotic hand to pick up and stack all four boxes on the goal so they stay stacked without hand contact for at
+least 10 controls. Maximize the peak number of boxes connected in the stack, up to four, and the final stable count,
+within 1795 controls.''
+\end{quote}
+together with the observation and action specification and a set of teacher demonstrations. Following the paper's
+hierarchical code generation, it first wrote the top-level loop and then expanded each function it called. The main
+numbers inside the perception and control functions are not written by hand: a fitting script estimates the
+perception regressions, finger poses, lift drift and release points from demonstrations (\S\ref{sec:fit}). The
+remaining constants, such as the motion speeds, the window positions, the color thresholds, the 80\% slip factor and
+two fixed offsets, were set by hand in the code. Figure~\ref{fig:code} shows the top-level policy code.
+
+\begin{figure}[t]
+\centering
+\begin{minipage}{0.96\linewidth}
+\begin{footnotesize}
+\begin{verbatim}
+def stack_on_goal(self, rgb):
+    # Pick up all four boxes, stack them on the goal, and keep the hand clear.
+    boxes = self.detect_boxes(rgb)                    # perception: four (xy, tall, shape class, far side)
+    support_height = 0.
+    # Place the shorter boxes first. Prefer the purple and orange boxes as supports.
+    for level, box in enumerate(sorted(boxes, key=lambda b: (b[1], -(b[2]%3), -(b[2]//3)))):
+        self.pick_and_place(box, level, support_height)
+        support_height += .085 if box[1] else .055
+    self.wait(15)
+
+def pick_and_place(self, box, level, support):
+    ...                                                # look up fitted finger poses and release point
+    self.move_z(transit, .008);  self.move_fingers(opened, 8)
+    self.move_xy([x, y], .010);  self.move_z(z, .004)  # approach and descend over the box
+    self.move_fingers(closed, 15);  self.wait(10)       # grasp
+    self.lift_and_carry(self.p['lift'][tall, shape], release)
+    self.move_z(release[2], .002)                      # lower onto the stack
+    self.move_fingers(opened, 25);  self.wait(5);  self.move_z(release[2] + .12, .008)
+\end{verbatim}
+\end{footnotesize}
+\end{minipage}
+\caption{Top-level policy code (\texttt{train-rebuild-1000/frozen/policy.py}, lightly shortened; the comments on the
+right are ours). The full program is 143 lines of NumPy. Speeds are in metres per control.}
+\label{fig:code}
+\end{figure}
+
+\subsection{Perception: \texttt{detect\_boxes}}
+For each of the four slots, the program crops two fixed windows of $24\times22$ pixels, one in each view
+(Fig.~\ref{fig:overview}a). In each window it computes three color channels from simple RGB differences, picks the
+dominant color from the window center, and builds a soft mask of that color after subtracting the window's border
+level. From the mask it computes the centroid, the square root of the area, the spread along each image axis and their
+covariance, and appends the mask pixels and the color as a one-hot vector. For the first slot it also appends a coarse
+silhouette of the hand, because the hand starts directly above that slot. A separate linear ridge
+regression~\citep{hastie2009elements} per slot (penalties 3, 4, 1 and 2) maps these features to four outputs: the wrist
+$x$ and $y$ for the grasp, whether the box is tall, and which of three grasp postures to use. Height and posture are
+rounded to the nearest class. Color and posture together give 9 ``shape'' classes, which index the fitted motion
+parameters below.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/overview.pdf}
+\caption{(a) The only input the program uses: the first camera pair of an episode (front view left, side view right),
+with the two perception windows of each slot. (b) The last frame of the same teacher demonstration. Training scene
+900000, demonstration 0, at the native $128\times128$ resolution per view.}
+\label{fig:overview}
+\end{figure}
+
+\subsection{Control primitives and their fitted parameters}\label{sec:fit}
+The control primitives (\texttt{move\_z}, \texttt{move\_xy}, \texttt{move\_fingers}, \texttt{wait}) move a target for
+the wrist and fingers in straight lines at a fixed speed and convert each step into normalized increments with the
+simulator's action scales. The program keeps its own record of the target and never reads joint positions. The
+fitted parameters come from the demonstrations by closed-form fits (Table~\ref{tab:params}), computed by
+\texttt{fit.py} with NumPy on a CPU.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{p{2.4cm}p{5.4cm}p{6.6cm}}
+\toprule
+Parameter & What it is & How it is fitted from the demonstrations \\
+\midrule
+\texttt{visual} & perception regressions, $4\times3501\times4$ & ridge regression on labels from the teacher's wrist path \\
+\texttt{poses} & open and closed finger targets per shape, $9\times2\times22$ & median over grasps (4 controls before, 21 after) \\
+\texttt{lift} & wrist drift in the first 10 controls of a lift & median per height and shape \\
+\texttt{release} & wrist position at release & median per height, shape and slot side \\
+\texttt{correction}, \texttt{slip} & release corrections & ridge regression of release residuals (below) \\
+\texttt{scale}, \texttt{home} & action scales, initial finger pose & copied from the demonstration files \\
+\bottomrule
+\end{tabular}
+\caption{Fitted parameters of the program.}
+\label{tab:params}
+\end{table}
+
+The labels come from the teacher's wrist trajectory, not from the simulator's box poses. For every pick, the lowest
+wrist point while the wrist is low on the pick side gives the grasp position and the height class, the thumb angle 24
+controls later gives the posture class, and the lowest wrist point on the placement side gives the release point. The
+release correction models how earlier boxes shift the stack: a ridge regression predicts each release residual from a
+one-hot code of the current box's class and the summed codes of the boxes below it, with four rounds of dropping
+residuals above 5\,mm. The program adds the correction for the current box, subtracts 80\% of the predicted slip of the
+layers below, and adds a fixed 4\,mm in $x$ and 2\,mm in $y$.
+
+The program stacks the short boxes first and breaks ties by color and grasp class. Each box takes about 350 controls;
+a whole plan takes 1,378 to 1,436 controls, after which the program returns zero increments. It is open loop: after the
+first image it never looks again, so it cannot notice or correct a slip.
+
+\subsection{Data and training (Stages 1 and 3)}\label{sec:data}
+We recorded one demonstration of the course's scripted teacher (nominal mode with recovery) on each of the first 1,000
+training-split scenes from scene ID 900000 (IDs 900000--901277). Each file holds the tiled RGB image every 5 controls,
+the executed actions, the 75-D robot state, the action limits and the action scales, 5.3\,GB in total. The teacher
+held four boxes in 961 of the 1,000 demonstrations. From these, \texttt{fit.py} extracted 3,960 usable picks out of
+4,000. In five-fold cross-validation the perception regressions agree with the teacher labels to within 0.07 to 0.35\,mm
+RMS depending on the slot, with no height errors and one posture error. After fitting, we copied \texttt{policy.py}
+and \texttt{parameters.npz} into a read-only folder and recorded their SHA-256 hashes, together with the scene split,
+the demonstration hashes and the evaluation adapter, before any evaluation ran.
+
+\subsection{What the agent uses, and what we disclose}\label{sec:disclose}
+\begin{itemize}[leftmargin=*,nosep]
+\item \textbf{At test time} the agent uses only the first $128\times256$ camera image of each episode. It discards all
+      reset arguments, including the episode seed. It uses no simulator state, scene ID, goal images, language model or
+      world model. Our launcher replaces only the evaluator's agent factory (\texttt{make\_agent}); \texttt{evaluate.py}
+      itself is unchanged.
+\item \textbf{Privileged state.} The scripted teacher reads the simulator state to produce the demonstrations. We use
+      it only to record training data; the fit uses the teacher's wrist path and images, not box poses. Simulator state
+      is also read by our analysis scripts (perception accuracy in \S\ref{sec:expb}, failures in \S\ref{sec:analysis}),
+      never by the agent.
+\item \textbf{Scripted controllers.} The course's scripted teacher, for training data only. Our policy is itself a
+      program.
+\item \textbf{Extra data.} The 1,000 demonstrations above, recorded by us on training scenes. Experiment A also uses
+      200 further training scenes to build its goal latents.
+\item \textbf{Task knowledge in the code.} The fixed perception windows, the two box heights (55 and 85\,mm) used to
+      track the stack height, and the motion speeds. The goal position enters only through the fitted release points.
+\item \textbf{History of the code.} \todo{check wording with the team.} The program's code was first written in a
+      session that used 200 teacher demonstrations from the first 200 \emph{validation} scenes and ran development tests
+      on 35 of them. When we found this, we kept the code unchanged, recorded new demonstrations on training scenes,
+      refit every parameter and froze the result before evaluating it. The hand-set constants in the code (for example
+      the 80\% slip factor, the window positions and the color thresholds) were not re-derived, so they may carry
+      information from those validation scenes. Our team had also evaluated a different scripted controller on all 300
+      validation scenes earlier. The validation scenes are therefore not a clean held-out test for us.
+\end{itemize}
+
+% ---------------------------------------------------------------------------------------------------------------
+\section{Official results}\label{sec:official}
+
+All 300 validation scenes with sample seeds 0, 2 and 3, using the Stage~5 evaluator with only the agent factory
+replaced. The program has no configuration options (\texttt{--configs '\{\}'}); the checkpoint argument names the frozen
+program. Run from a clean course checkout at commit \texttt{9540172}:
+\begin{footnotesize}
+\begin{verbatim}
+cd train-rebuild-1000/course && PYTHONPATH=$PWD MUJOCO_GL=egl python ../tools/score.py --workers 180 \
+    --destination ../results/train-rebuild
+# runs the course evaluate.main() with make_agent replaced and these arguments:
+#   ../frozen/policy.py --kind df --split val --start-seed 100000 --scenes 300
+#   --target-count 4 --horizon 1795 --sample-seeds 0 2 3 --resolution 128
+\end{verbatim}
+\end{footnotesize}
+
+\begin{table}[h]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccccc}
+\toprule
+Agent & $\geq1$ & $\geq2$ & $\geq3$ & 4 & Grasp & Mean boxes & agent\_s & Ratio \\
+\midrule
+Policy only (course)  & 81.4\% & 35.7\% & 8.6\% & 1.1\% & 99.4\% & 1.27 & -- & -- \\
+Planner (course)      & 85.2\% & 41.4\% & 11.8\% & 2.4\% & 99.1\% & 1.41 & 43.9\,s & 1.00 \\
+\textbf{Ours}         & 100\% & 100\% & 97.7\% & 95.7\% & 100\% & \textbf{3.93} & 0.018\,s & 0.0004 \\
+Ours + ranking (Exp.~A) & 100\% & 100\% & 97.3\% & 95.3\% & 100\% & 3.93 & 5.9\,s & 0.13 \\
+\bottomrule
+\end{tabular}
+\caption{Official results on the 300 validation scenes, mean over seeds 0, 2 and 3. Columns $\geq k$ give the share of
+episodes whose stack reached at least $k$ boxes. Course rows are the published numbers, except the planner's agent\_s,
+which we measured. agent\_s is the mean time per episode inside \texttt{agent.step}; the ratio divides it by the course
+planner's, both on one NVIDIA A40 (\S\ref{sec:compute}).}
+\label{tab:official}
+\end{table}
+
+The program is deterministic and the simulator depends only on the scene, so all three seeds give the same outcome in
+every scene: 3.933 mean boxes per seed, 287 of 300 scenes held four boxes for 10 controls (95.7\%), and a mean final
+count of 3.88. A bootstrap over the 300 scenes~\citep{efron1994bootstrap} (10,000 resamples) gives a 95\% interval of
+3.89 to 3.97 for mean boxes, 2.5 boxes above the course planner. This supports H1. With $\Delta = 3.93 - 1.41 =
+2.52$, the performance formula gives the maximum of 20 points. Figure~\ref{fig:official} compares our two
+configurations with the course baselines.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.8\linewidth]{figures/official.pdf}
+\caption{Mean boxes on the 300 validation scenes (seeds 0, 2, 3). The black lines on our two bars are 95\%
+bootstrap intervals over scenes.}
+\label{fig:official}
+\end{figure}
+
+\paragraph{Compute ratio.}\label{sec:compute} We timed the course planner (16 candidates, $\tau=0.25$) with the
+unchanged evaluator on one NVIDIA A40, one worker per GPU, on the first 30 validation scenes with seed 0. It spent
+43.9\,s per episode in \texttt{agent.step} on average (41.4 to 62.7\,s). Our program's official run used the same GPU
+type and spent 0.018\,s per episode on average and at most 0.1\,s (the evaluator rounds to 0.1\,s), a ratio of
+0.0004, far below the limit of 3. The program's only work is one perception pass and building the plan at the first
+step; every later step returns a precomputed block. Our agent does not use the GPU at all; the simulator uses it for
+rendering.
+
+\paragraph{Other configurations run on validation.} Before this run we also fitted the same program on 200 training
+demonstrations (the first 200 of the 1,000). On the same benchmark it reached 3.90 mean boxes and held four on 275
+scenes. We chose 1,000 demonstrations as our submission before evaluating it. Together with the two runs of the ranking
+variant in Experiment A, these are the only configurations of this program we ran on validation.
+
+% ---------------------------------------------------------------------------------------------------------------
+\section{Experiment A: with and without world-model ranking}\label{sec:expa}
+
+Our program does not use a world model, so following the rubric we rank candidates of our own program with the
+provided one (\texttt{jepa/smwm-c3/model.pt}). We wrote the design down before running it
+(\texttt{cap-experiments/PLAN.md}) and changed nothing in it after seeing results.
+
+\paragraph{Candidates.} At each of the four placements the program proposes five versions of its final descent onto
+the stack: the default, and the release point shifted by 3\,mm in $+x$, $-x$, $+y$ or $-y$, spread evenly over the
+descent. Everything before the descent is identical. With all shifts at zero, the candidate code reproduces the frozen
+program exactly; we checked this on all 1,000 training first images.
+
+\paragraph{Ranking.} When a descent starts, the agent encodes its last three camera images with the world model and
+rolls each candidate's next 16 action blocks forward with the model's own rollout function, normalizing actions with
+the released policy's action statistics, exactly as the course planner does. It picks the candidate whose final
+predicted latent has the smallest squared distance to a goal latent for that stack level, $\arg\min_i
+\norm{\hat z^{(i)}_{16} - g_\ell}^2$, with ties going to the default. Unlike the course planner, the agent may not use the
+scene's subgoal images, which come from a scripted run of the same scene. Instead the goal latent $g_\ell$ is the mean
+world-model latent of the image 16 blocks after the $\ell$-th descent starts, taken from runs of the program on 200
+other training scenes (IDs from 905000). We average over the 194 runs that held all four boxes. The ranking therefore
+asks which candidate looks most like a typical successful placement. The agent now also uses the images at the four
+decision points and runs the world model on the CPU, which costs 5.9\,s of agent time per episode (ratio 0.13 to the
+course planner).
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{llcccc}
+\toprule
+Scenes & Ranking & Mean boxes & Held four & Shifted release & agent\_s \\
+\midrule
+Validation, 300 $\times$ seeds 0, 2, 3 & no  & 3.933 & 287 & --     & 0.018\,s \\
+                                       & yes & 3.927 & 282 & 99.7\% & 5.9\,s \\
+Held-out training, 300 $\times$ seed 0 & no  & 3.927 & 281 & --     & 0.018\,s \\
+                                       & yes & 3.927 & 283 & 99.8\% & 6.1\,s \\
+\bottomrule
+\end{tabular}
+\caption{Experiment A. Held four is out of 300 scenes. ``Shifted release'' is the share of placement decisions
+(3,600 on validation, 1,200 on training scenes) where the ranking picked one of the four shifted candidates. Paired
+difference in mean boxes, ranking minus no ranking: $-0.007$ on validation (95\% interval $-0.03$ to $+0.02$; 3 scenes
+better, 6 worse) and $0.000$ on training scenes ($-0.03$ to $+0.03$; 5 better, 5 worse).}
+\label{tab:expa}
+\end{table}
+
+\paragraph{Findings.} World-model ranking did not change mean boxes (Table~\ref{tab:expa}). The decision logs show why.
+The ranking chose a shifted release in almost every decision, but the five candidates' predicted latents hardly
+differ: across the 3,600 validation decisions, the median spread of their distances to the goal latent is 0.10,
+against a median distance of 6.1, and the median gap between the best and second-best candidate is 0.02. The choices
+also follow a fixed pattern by stack level rather than by scene. At the third placement, for example, the ranking chose
+the $-y$ shift in 60\% of decisions and the $+y$ shift never. A 3\,mm change in the release point is below what the
+world model can tell apart in $128\times128$ images, and Experiment B shows that corrections of this size hardly
+affect the outcome anyway. So H3 is answered in the negative for this design: the provided world model did not improve
+the program.
+
+\paragraph{A first run with a bug.} Our first run of this experiment built the goal latents from only 17 of the 194
+successful goal-scene runs. Successful episodes end as soon as four boxes have been held for 10 controls, which is
+usually just before the image used for the last goal latent, and the script required all four images. We fixed the bug
+and declared the fixed run primary before seeing any result of either run
+(\texttt{cap-experiments/records/changes.md}). The first run gave nearly the same numbers: 3.933 mean boxes and 284
+held on validation, 3.930 and 284 on training scenes, with a shifted release in 99.9\% of decisions.
+
+% ---------------------------------------------------------------------------------------------------------------
+\section{Experiment B: evidence for each stage we changed}\label{sec:expb}
+
+Relative to the course pipeline we changed Stage 1 (the data: our own 1,000 scripted-teacher demonstrations instead of
+the noisy 20,000-episode dataset) and Stage 3 (the policy: a fitted program instead of the diffusion policy). We did not
+train or fine-tune a world model (Stages 2 and 4) and we kept the Stage 5 evaluator. To avoid using validation scenes
+for these comparisons, every result in this section uses 300 held-out training scenes (the first 300 training-split IDs
+from 910000) with seed 0; the program is deterministic, so one seed suffices. These scenes share no ID with the
+fitting, goal or validation scenes.
+
+\paragraph{Stage 1: how much data.} We ran \texttt{fit.py} on the first 100, 200, 500 and 1,000 demonstrations.
+Beyond 100 demonstrations the amount of data made no difference we could detect: mean boxes were 3.92, 3.90, 3.94 and
+3.93, and every paired difference to the 1,000-demonstration fit has a 95\% interval that contains zero
+(Table~\ref{tab:expb}, Fig.~\ref{fig:expb}a). More data did make the perception fit agree more closely with the
+teacher labels. For example, the cross-validated RMS error of the first slot's $x$ estimate fell from 0.15\,mm with
+100 demonstrations to 0.10\,mm with 1,000, and the third slot's $y$ estimate from 0.61 to 0.35\,mm. These errors are
+already a fraction of a millimetre, so they are probably not what limits the program. Refitting on the 1,000
+demonstrations reproduced the frozen parameters to within $3\times10^{-12}$.
+
+\paragraph{Stage 3: each fitted primitive.} Starting from the 1,000-demonstration fit, we removed one fitted primitive
+at a time: the release correction (\texttt{correction} and \texttt{slip} set to zero), the lift drift (\texttt{lift} set
+to zero), and the box positions from perception (each slot's predicted position replaced by that slot's mean training
+label). Only the perceived positions matter clearly. Without them mean boxes fell from 3.93 to 3.29 and the number of
+scenes holding four boxes from 281 to 144 (paired difference $-0.64$, 95\% interval $-0.74$ to $-0.53$). The boxes
+move up to 6\,mm from their slot, and the hand has to grasp close to the center of the box. Removing the release
+correction ($-0.01$, interval $-0.05$ to $+0.02$) or the lift drift ($+0.02$, interval $-0.01$ to $+0.05$) made no
+difference we could detect (Fig.~\ref{fig:expb}b). So the two fitted motion corrections are not needed at this level
+of accuracy. We kept them because the submitted program was frozen before these experiments. In short, Experiment B
+supports H2 for perception but not for the amount of data or the two motion corrections.
+
+\paragraph{Stage 3: perception accuracy.} On the initial images of the same 300 scenes we compared the program's
+estimates with the simulator's boxes (used only for scoring). The height class was right for all 1,200 boxes. Each
+slot predicts a wrist target, which sits a constant 115\,mm from the box center in $x$. After removing that offset,
+the estimates differ from the true box positions by 0.06 to 0.33\,mm RMS depending on slot and axis, and by at most
+0.20 to 0.67\,mm for 95\% of boxes. Perception is therefore accurate to well under a millimetre on new scenes.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lcccc}
+\toprule
+Variant & Mean boxes & Held four & Mean final & vs.\ 1,000 (95\% CI) \\
+\midrule
+fit on 100 demonstrations   & 3.92 & 281 & 3.86 & $-0.00$ ($-0.04$, $+0.04$) \\
+fit on 200 demonstrations   & 3.90 & 275 & 3.79 & $-0.03$ ($-0.07$, $+0.01$) \\
+fit on 500 demonstrations   & 3.94 & 284 & 3.88 & $+0.02$ ($-0.02$, $+0.05$) \\
+fit on 1,000 demonstrations (submitted) & 3.93 & 281 & 3.87 & -- \\
+\midrule
+without release correction  & 3.91 & 276 & 3.83 & $-0.01$ ($-0.05$, $+0.02$) \\
+without lift drift          & 3.95 & 286 & 3.89 & $+0.02$ ($-0.01$, $+0.05$) \\
+without perceived positions & 3.29 & 144 & 2.95 & $-0.64$ ($-0.74$, $-0.53$) \\
+\bottomrule
+\end{tabular}
+\caption{Experiment B on 300 held-out training scenes with seed 0. Held four is out of 300 scenes. The ablations
+start from the 1,000-demonstration fit. The last column is the paired difference in mean boxes to the
+1,000-demonstration fit.
+Intervals are paired bootstrap intervals over the 300 scenes.}
+\label{tab:expb}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/expb.pdf}
+\caption{Experiment B on 300 held-out training scenes. (a) Mean boxes against the number of demonstrations used for
+fitting, with 95\% bootstrap intervals. (b) Mean boxes after removing one fitted primitive from the
+1,000-demonstration fit.}
+\label{fig:expb}
+\end{figure}
+
+% ---------------------------------------------------------------------------------------------------------------
+\section{Analysis: failure cases and what did not work}\label{sec:analysis}
+
+\paragraph{Failure cases.} On the validation benchmark 13 of 300 scenes did not hold four boxes (the same 13 for every
+seed). We replayed each one and recorded the stack count before every placement and the boxes in the order the program
+stacks them (Table~\ref{tab:failures}, Fig.~\ref{fig:failures}). Every failure starts at one placement. In six scenes
+the second (short) box did not stay on the first: in the replays it rests on the goal square next to the first box. In
+six scenes the first tall box, placed third, fell off the two short boxes or knocked them over. In one scene the first
+box was never counted as placed. The box that failed was 60\,mm wide in 11 of the 13 scenes, although only about a
+third of all placements involve a 60\,mm box. We think the grasp of the widest box is the weak point: it fills more of
+the hand, so the same error in the grasp position leaves less margin when the box is set down. Because the program is
+open loop, it continues its plan after such an error and cannot retry.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lccl}
+\toprule
+First failed placement & Scenes & With a 60\,mm box & What happened \\
+\midrule
+1 (first short box)  & 1 & 1 & box never counted as placed \\
+2 (second short box) & 6 & 5 & box ends next to the first box \\
+3 (first tall box)   & 6 & 5 & tall box falls or topples the stack \\
+4 (second tall box)  & 0 & -- & -- \\
+\bottomrule
+\end{tabular}
+\caption{The 13 validation scenes that did not hold four boxes, by the first placement after which the stack count was
+lower than the number of boxes placed.}
+\label{tab:failures}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/failures.pdf}
+\caption{Two failure cases on validation scenes (front and side views, rendered at $256\times256$ for this figure; the
+agent saw the usual $128\times128$ images). (a) The 60\,mm-wide short box ended next to the first box at the second
+placement. (b) The first tall box, 60\,mm wide, toppled the two short boxes at the third placement.}
+\label{fig:failures}
+\end{figure}
+
+\paragraph{What did not work.}
+\begin{itemize}[leftmargin=*,nosep]
+\item World-model ranking (Experiment A): the provided world model could not tell apart release points 3\,mm apart,
+      so ranking them changed nothing while adding 5.9\,s of agent time per episode.
+\item More data and more fitted corrections did not help measurably. On validation the 200-demonstration fit held
+      four boxes on 12 fewer scenes than the 1,000-demonstration fit (275 vs.\ 287), but on held-out training scenes
+      the same two fits differ by 6 scenes and the paired interval contains zero (Table~\ref{tab:expb}). The release
+      correction and the lift drift, which take most of the fitting code, also showed no measurable effect.
+\item Open-loop execution: the program cannot see a slip after the first image, so every failure above becomes
+      permanent.
+\item Renderer dependence: the program reads small pixel windows. All our numbers are from Linux with EGL rendering on
+      NVIDIA GPUs (A40, L40, RTX A6000 gave identical outcomes). A software renderer produced different pixels in about
+      a third of the image in a quick check, so results on another renderer may differ.
+\end{itemize}
+
+% ---------------------------------------------------------------------------------------------------------------
+\section*{Code, reproducibility and AI use}
+
+\paragraph{Code.} \url{https://github.com/simnlee/cis6280-final-project}, branch \todo{branch}, commit \todo{hash}.
+\texttt{train-rebuild-1000/} holds the program, the fit, the demonstration receipts (scene ID and SHA-256 of every
+file), the freeze record and the three evaluator JSON reports of the official run. \texttt{cap-experiments/} holds the
+code, plan, logs and JSON reports of Experiments A and B, the timing runs and the failure replays, and
+\texttt{make\_figures.py}. Appendix~\ref{app:commands} lists the command behind each number.
+
+\paragraph{AI-use statement.} \todo{edit to match what each of you did.} We used OpenAI Codex to write the program
+(the perception and control functions and the fitting script) in a separate session with the Code as Policies paper
+as its reference, and to build the original data recording and evaluation tools. We used Claude Code (Anthropic) to
+review the work for leaks between training and validation data, to re-record the demonstrations on training scenes and
+refit the program, to design, implement and run Experiments A and B and the failure analysis on the cluster, to make
+the figures and to draft this report. All reported numbers come from the official \texttt{evaluate.py} JSON reports in
+the repository. The authors chose the method and the experiments and checked the results.
+
+\appendix
+\section{Commands behind each number}\label{app:commands}
+All commands run from the repository root. \texttt{train-rebuild-1000/course} is a clean course checkout at
+\texttt{9540172}; every job script sets \texttt{PYTHONPATH} to it, uses \texttt{MUJOCO\_GL=egl} and one thread per
+worker.
+\begin{itemize}[leftmargin=*,nosep]
+\item Data, fit, freeze and official results (\S\ref{sec:data}, Table~\ref{tab:official}, Fig.~\ref{fig:official}):
+      \texttt{srun --gpus=1 --cpus-per-task=180 bash train-rebuild-1000/jobs/pipeline.sh}, then
+      \texttt{tools/summarize.py} in the course checkout writes \texttt{train-rebuild-1000/results/summary.json}.
+\item Experiment A (Table~\ref{tab:expa}): \texttt{srun --gpus=1 --constraint=a40 --cpus-per-task=120 bash
+      cap-experiments/jobs/exp\_a.sh}.
+\item Experiment B (Table~\ref{tab:expb}, Fig.~\ref{fig:expb}): \texttt{cap-experiments/jobs/exp\_b\_size.sh} and
+      \texttt{cap-experiments/jobs/exp\_b\_ablate.sh}, each with \texttt{--gpus=1 --cpus-per-task=100}.
+\item Compute ratio (\S\ref{sec:compute}): \texttt{cap-experiments/jobs/timing.sh START} on one A40 for each of the
+      six five-scene blocks starting at validation scenes 100035, 100072, 100102, 100166, 100187 and 100236.
+\item Failure analysis (Table~\ref{tab:failures}, Fig.~\ref{fig:failures}): \texttt{cap-experiments/jobs/failures.sh}.
+\item Summaries and figures: \texttt{python cap-experiments/summarize.py} (in the course checkout) and
+      \texttt{python cap-experiments/make\_figures.py}.
+\end{itemize}
+
+\bibliographystyle{plainnat}
+\bibliography{cap_references}
+
+\end{document}
